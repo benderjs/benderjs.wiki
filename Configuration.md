@@ -1,6 +1,6 @@
 ## Configuration files
 
-In order to create empty configuration files for your project, type `bender init`. This will create following structure in your current working directory:
+In order to create an  empty configuration files for your project, type `bender init`. This will create a following structure in your current working directory:
 
 ```
 .
@@ -10,9 +10,9 @@ In order to create empty configuration files for your project, type `bender init
 /bender.js
 ```
 
-- `/.bender/` - Bender's local directory - contains cache, databases and local configuration file
+- `/.bender/` - Bender's local directory - contains the cache, databases and local configuration file
 - `/.bender/bender.js` - local configuration file - this file should be unique for each developer's environment
-- `/bender.js` - project configuration file - should contain common project configuration options shared between developers
+- `/bender.js` - project configuration file - should contain a common project's configuration shared between the developers
 
 ## Global configuration
 
@@ -39,7 +39,7 @@ Following order is used while starting Bender:
 2. Project configuration - `project/bender.js`
 3. Local configuration - `project/.bender/bender.js`
 
-Subsequent configuration override options defined previous one.
+Subsequent configuration override options defined in previous one.
 
 ## Configuration options
 
@@ -80,7 +80,7 @@ applications: {
 
 Each application has multiple properties that can be defined:
 
-- `path` - path to application's directory *(Optional)*
+- `path` - a path to application's directory *(Optional)*
   
     Example:
     ```javascript
@@ -95,13 +95,13 @@ Each application has multiple properties that can be defined:
     }
     
     /*
-    after Bender server is started, it will host this application's files under following URLs:
+    after Bender server is started, it will host application's files under following URLs:
     http://localhost:1030/apps/foo/core.js
     http://localhost:1030/apps/foo/lib/bar.js
     */
     ```
 
-- `proxy` - address of application's server where Bender should proxy to *(Optional)*
+- `proxy` - an address of application's server where Bender should proxy to *(Optional)*
 
     Example
     ```javascript
@@ -139,12 +139,12 @@ Each application has multiple properties that can be defined:
     }
     
     /*
-    after Bender server is started, it will host this application's files under following URLs:
+    after Bender server is started, it will host application's files under following URLs:
     http://localhost:1030/apps/custom-url/core.js
     http://localhost:1030/apps/custom-url/lib/bar.js
     */
 
-- `files` - array of files that should be included in the test context. *(Required)*
+- `files` - an array of files that should be included in the test context. *(Required)*
 
     Example:
     ```javascript
@@ -160,7 +160,7 @@ Each application has multiple properties that can be defined:
     }   
     ```
     
-  when a test is executed, application's files will be included in the test page head section:
+  When a test is executed, application's files will be included in the the test page `<head>` section:
     
     ```html
     <head>
@@ -179,13 +179,13 @@ Each application has multiple properties that can be defined:
 
 **Default:** `['IE8', 'IE9', 'IE10', 'IE11', 'Firefox', 'Safari', 'Chrome', 'Opera']`
 
-Default list of browsers to be used while creating a job. You can define a whole family of browsers or a specific major version of a browser.
+Default list of browsers to be used while creating a job. You can define a whole family of browsers or a specific major version of it.
 
 Example:
 ```javascript
 browsers: ['chrome', 'firefox', 'ie11']
 /*
-This means if you create a job for all of this browsers, any version of Chrome and Firefox and Internet Explorer in version 11 only can be used to execute a job
+This means if you create a job for all of these browsers, any version of Chrome and Firefox and Internet Explorer in version 11 can be used to execute a job
 */
 ```
 
@@ -193,7 +193,7 @@ This means if you create a job for all of this browsers, any version of Chrome a
 
 *(Optional)*
 
-Define a default test framework for the project. This option could be overridden by test groups `framework`.
+Define a default test framework for the project. This option could be overridden by test group's `framework` property.
 
 Example:
 ```javascript
@@ -204,7 +204,7 @@ framework: 'yui'
 
 *(Required)*
 
-List of plugins to be loaded on Bender startup. For more information on plugins, see [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins) wiki page.
+List of plugins to be loaded on Bender's startup. For more information on plugins, see [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins) wiki page.
 
 Example:
 ```javascript
@@ -233,7 +233,7 @@ Test duration threshold above which a test is marked as slow.
 
 **Default:** 3
 
-Number of retries to perform before marking a test as failed. This one is used when running a test from a jobs.
+A number of retries to perform before marking a test as failed. This one is used when running a test from a job.
 
 #### tests
 
@@ -243,7 +243,7 @@ List of test groups for the project. At least one test group must be defined.
 
 Each test group has multiple configuration options:
 
-- `applications` - list of applications to be loaded in test context for this group's tests *(Optional)*
+- `applications` - a list of applications to be loaded in test context for this group's tests *(Optional)*
 
     Example:
     ```javascript
@@ -291,7 +291,7 @@ Each test group has multiple configuration options:
     ```
     
 - `basePath` - base path to tests directory. *(Required)* 
-- `paths` - list of paths used to build the tests list. Paths are relative to the `basePath` of the group. *(Required)*
+- `paths` - a list of paths used to build the tests list visible on the [Dashboard](https://github.com/benderjs/benderjs/wiki/Dashboard). Paths are relative to the `basePath` of the group. *(Required)*
 
     Example:
     ```javascript
@@ -309,7 +309,7 @@ Each test group has multiple configuration options:
     */
     ```
     
-  You can exclude some directories, i.e. containing test assets. To do this add `!` at the beginning of the path.
+  You can exclude some paths, i.e. containing test assets. To do this add `!` at the beginning of the path.
   
     Example:
     ```javascript
@@ -331,4 +331,4 @@ Each test group has multiple configuration options:
 
 **Default:** 60s
 
-Timeout after which a test will be marked as failed (timed-out) or fetched again.
+A timeout after which a test will be fetched again or marked as failed (timed-out).

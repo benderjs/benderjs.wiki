@@ -51,15 +51,15 @@ More information on how to use values from configuration file in custom plugins 
 
 Below is the list of default Bender configuration options:
 
-- [applications](https://github.com/benderjs/benderjs/wiki/Plugins#applications)
-- [browsers](https://github.com/benderjs/benderjs/wiki/Plugin#browsers)
-- [framework](https://github.com/benderjs/benderjs/wiki/Plugin#framework)
-- [plugins](https://github.com/benderjs/benderjs/wiki/Plugin#plugins)
-- [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Plugin#slowAvgThreshold)
-- [slowThreshold](https://github.com/benderjs/benderjs/wiki/Plugin#slowThreshold)
-- [testRetries](https://github.com/benderjs/benderjs/wiki/Plugin#testRetries)
-- [tests](https://github.com/benderjs/benderjs/wiki/Plugin#tests)
-- [testTimeout](https://github.com/benderjs/benderjs/wiki/Plugin#testTimeout)
+- [applications](https://github.com/benderjs/benderjs/wiki/Configuration#applications)
+- [browsers](https://github.com/benderjs/benderjs/wiki/Configuration#browsers)
+- [framework](https://github.com/benderjs/benderjs/wiki/Configuration#framework)
+- [plugins](https://github.com/benderjs/benderjs/wiki/Configuration#plugins)
+- [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowAvgThreshold)
+- [slowThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowThreshold)
+- [testRetries](https://github.com/benderjs/benderjs/wiki/Configuration#testRetries)
+- [tests](https://github.com/benderjs/benderjs/wiki/Configuration#tests)
+- [testTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#testTimeout)
 
 #### applications
 

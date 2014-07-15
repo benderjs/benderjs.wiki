@@ -1,7 +1,7 @@
 Welcome to the Bender.js wiki!
 
 - About
-- Installation
+- [Installation](https://github.com/benderjs/benderjs/wiki/Installation)
 - Configuration
 - Tests
 - Jobs

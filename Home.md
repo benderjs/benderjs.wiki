@@ -2,7 +2,7 @@ Welcome to the Bender.js wiki!
 
 - About
 - [Installation](https://github.com/benderjs/benderjs/wiki/Installation)
-- Configuration
+- [Configuration](https://github.com/benderjs/benderjs/wiki/Configuration)
 - Tests
 - Jobs
 - Command line

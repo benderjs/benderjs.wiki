@@ -1,0 +1,334 @@
+## Configuration files
+
+In order to create empty configuration files for your project, type `bender init`. This will create following structure in your current working directory:
+
+```
+.
+..
+/.bender/
+    - bender.js
+/bender.js
+```
+
+- `/.bender/` - Bender's local directory - contains cache, databases and local configuration file
+- `/.bender/bender.js` - local configuration file - this file should be unique for each developer's environment
+- `/bender.js` - project configuration file - should contain common project configuration options shared between developers
+
+## Global configuration
+
+You can also define a global Bender configuration stored in `.bender/bender.js` file located in your HOME directory.
+
+On Windows this would be:
+
+```
+C:\Users\<user_name>`\.bender\bender.js
+```
+
+On Linux:
+
+```
+~/.bender/bender.js
+```
+
+## Configuration load order
+
+Following order is used while starting Bender:
+
+0. Bender defaults
+1. Global configuration - `<home>/.bender/bender.js`
+2. Project configuration - `project/bender.js`
+3. Local configuration - `project/.bender/bender.js`
+
+Subsequent configuration override options defined previous one.
+
+## Configuration options
+
+Bender has predefined list of configuration options. However, the list of options can be extended by a 3rd party plugin.
+
+More information on how to use values from configuration file in custom plugins can be found on [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins) wiki page.
+
+### Default options
+
+Below is the list of default Bender configuration options:
+
+- [applications](https://github.com/benderjs/benderjs/wiki/Plugins#applications)
+- [browsers](https://github.com/benderjs/benderjs/wiki/Plugin#browsers)
+- [framework](https://github.com/benderjs/benderjs/wiki/Plugin#framework)
+- [plugins](https://github.com/benderjs/benderjs/wiki/Plugin#plugins)
+- [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Plugin#slowAvgThreshold)
+- [slowThreshold](https://github.com/benderjs/benderjs/wiki/Plugin#slowThreshold)
+- [testRetries](https://github.com/benderjs/benderjs/wiki/Plugin#testRetries)
+- [tests](https://github.com/benderjs/benderjs/wiki/Plugin#tests)
+- [testTimeout](https://github.com/benderjs/benderjs/wiki/Plugin#testTimeout)
+
+#### applications
+
+*(Optional)*
+
+Defines a list of applications used in the project in following structure:
+
+```
+applications: {
+    <applicationName>: {
+        path: <applicationPath>,
+        files: <applicationFiles>,
+        proxy: <applicationServer>,
+        url: <applicationURL>
+    }
+}
+```
+
+Each application has multiple properties that can be defined:
+
+- `path` - path to application's directory *(Optional)*
+  
+    Example:
+    ```javascript
+    applications: {
+        foo: {
+            path: 'foo/',
+            files: [
+                'core.js',
+                'lib/bar.js'
+            ]
+        }
+    }
+    
+    /*
+    after Bender server is started, it will host this application's files under following URLs:
+    http://localhost:1030/apps/foo/core.js
+    http://localhost:1030/apps/foo/lib/bar.js
+    */
+    ```
+
+- `proxy` - address of application's server where Bender should proxy to *(Optional)*
+
+    Example
+    ```javascript
+    applications: {
+        foo: {
+            proxy: 'http://cdn.foo.com/',
+            files: [
+                'core.js',
+                'lib/bar.js'
+            ]
+        }
+    }
+    
+    /*
+    after Bender server is started, it will proxy following URLs to the application's server:
+    http://localhost:1030/apps/foo/core.js -> http://cdn.foo.com/apps/foo/core.js
+    http://localhost:1030/apps/foo/lib/bar.js -> http://cdn.foo.com/apps/foo/lib/bar.js
+    */
+    ```
+    
+
+- `url` - application's URL that will be used by Bender to host application's files. If not specified, application's name will be used. *(Optional)*
+
+    Example:
+    ```javascript
+    applications: {
+        foo: {
+            path: 'foo/',
+            url: 'custom-url/',
+            files: [
+                'core.js',
+                'lib/bar.js'
+            ]
+        }
+    }
+    
+    /*
+    after Bender server is started, it will host this application's files under following URLs:
+    http://localhost:1030/apps/custom-url/core.js
+    http://localhost:1030/apps/custom-url/lib/bar.js
+    */
+
+- `files` - array of files that should be included in the test context. *(Required)*
+
+    Example:
+    ```javascript
+    applications: {
+        foo: {
+            path: 'foo/',
+            files: [
+                'core.js',
+                'lib/bar.js',
+                'style.css'
+            ]
+        }
+    }   
+    ```
+    
+  when a test is executed, application's files will be included in the test page head section:
+    
+    ```html
+    <head>
+    ...
+    <script src="/apps/foo/core.js"></script>
+    <script src="/apps/foo/lib/bar.js"></script>
+    <link rel="stylesheet" href="/apps/foo/style.css"></link>
+    
+    ...
+    </head>
+    ```
+
+#### browsers
+
+*(Optional)*
+
+**Default:** `['IE8', 'IE9', 'IE10', 'IE11', 'Firefox', 'Safari', 'Chrome', 'Opera']`
+
+Default list of browsers to be used while creating a job. You can define a whole family of browsers or a specific major version of a browser.
+
+Example:
+```javascript
+browsers: ['chrome', 'firefox', 'ie11']
+/*
+This means if you create a job for all of this browsers, any version of Chrome and Firefox and Internet Explorer in version 11 only can be used to execute a job
+*/
+```
+
+#### framework
+
+*(Optional)*
+
+Define a default test framework for the project. This option could be overridden by test groups `framework`.
+
+Example:
+```javascript
+framework: 'yui'
+```
+
+#### plugins
+
+*(Required)*
+
+List of plugins to be loaded on Bender startup. For more information on plugins, see [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins) wiki page.
+
+Example:
+```javascript
+plugins: ['benderjs-jasmine', 'benderjs-jquery']
+```
+
+#### slowAvgThreshold
+
+*(Optional)*
+
+**Default:** 200ms
+
+Average test duration threshold above which a test is marked as slow.
+
+#### slowThreshold
+
+*(Optional)*
+
+**Default:** 30s
+
+Test duration threshold above which a test is marked as slow.
+
+#### testRetries
+
+*(Optional)*
+
+**Default:** 3
+
+Number of retries to perform before marking a test as failed. This one is used when running a test from a jobs.
+
+#### tests
+
+*(Required)*
+
+List of test groups for the project. At least one test group must be defined.
+
+Each test group has multiple configuration options:
+
+- `applications` - list of applications to be loaded in test context for this group's tests *(Optional)*
+
+    Example:
+    ```javascript
+    applications: {
+        foo: {
+            path: 'foo/',
+            files: [
+                'core.js',
+                'style.css'
+            ]
+        }
+    },
+    
+    framework: 'yui',
+    
+    tests: {
+        SampleGroup: {
+            applications: ['foo'],
+            basePath: 'tests/',
+            paths: ['/']
+        }
+    }
+    
+    /*
+    when a test from the SampleGroup is executed, application's files will be included in the test page
+    */
+    ```
+    
+- `framework` - name of a test framework to use in the tests from this group. This will override the default framework defined in the configuration file. *(Optional)*
+
+    Example:
+    ```javascript
+    framework: 'yui',
+
+    plugins: ['benderjs-yui', 'benderjs-qunit'],
+    
+    tests: {
+        SampleGroup: {
+            applications: ['foo'],
+            framework: 'qunit', // this will override the default framework
+            basePath: 'tests/',
+            paths: ['/']
+        }
+    }
+    ```
+    
+- `basePath` - base path to tests directory. *(Required)* 
+- `paths` - list of paths used to build the tests list. Paths are relative to the `basePath` of the group. *(Required)*
+
+    Example:
+    ```javascript
+    framework: 'yui',
+        
+    tests: {
+        SampleGroup: {
+            basePath: 'tests/',
+            paths: ['one/', 'two/']
+        }
+    }
+    
+    /*
+    in such configuration, Bender will search tests/one/ and test/two/ directories for tests
+    */
+    ```
+    
+  You can exclude some directories, i.e. containing test assets. To do this add `!` at the beginning of the path.
+  
+    Example:
+    ```javascript
+    tests: {
+        SampleGroup: {
+            basePath: 'tests/',
+            paths: ['one/', 'two/', '!_assets/']
+        }
+    }
+    
+    /*
+    such configuration means that all _assets/ directories found in tests/one/ and tests/two/ will be omitted
+    */
+    ```
+    
+#### testTimeout
+
+*(Optional)*
+
+**Default:** 60s
+
+Timeout after which a test will be marked as failed (timed-out) or fetched again.

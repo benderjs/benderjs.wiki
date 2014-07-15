@@ -12,7 +12,7 @@ Welcome to the Bender.js wiki!
 - Reporters
 - URLs
 
-## Adapters for test frameworks:
+## Adapters for frameworks:
 
 - [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine)
 - [benderjs-qunit](https://github.com/benderjs/benderjs-qunit)

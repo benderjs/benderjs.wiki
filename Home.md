@@ -6,10 +6,14 @@ Welcome to the Bender.js wiki!
 - Tests
 - Jobs
 - Command line
+- Directives
 - Server
 - Dashboard
-- Plugins
+- [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)
+- Framework adapters
 - Reporters
+- Test builders
+- Page builders
 - URLs
 
 ## Test framework adapters

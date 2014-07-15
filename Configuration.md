@@ -16,12 +16,12 @@ In order to create empty configuration files for your project, type `bender init
 
 ## Global configuration
 
-You can also define a global Bender configuration stored in `.bender/bender.js` file located in your HOME directory.
+You can also define a global Bender configuration stored in `.bender/bender.js` file located in your `HOME` directory.
 
 On Windows this would be:
 
 ```
-C:\Users\<user_name>`\.bender\bender.js
+C:\Users\<user_name>\.bender\bender.js
 ```
 
 On Linux:

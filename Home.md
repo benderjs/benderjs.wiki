@@ -12,13 +12,13 @@ Welcome to the Bender.js wiki!
 - Reporters
 - URLs
 
-## Adapters for frameworks:
+## Test framework adapters
 
 - [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine)
 - [benderjs-qunit](https://github.com/benderjs/benderjs-qunit)
 - [benderjs-yui](https://github.com/benderjs/benderjs-yui)
 
-## Other plugins:
+## Other plugins
 
 - [benderjs-amd](https://github.com/benderjs/benderjs-amd) - basic AMD support
 - [benderjs-ckeditor](https://github.com/benderjs/benderjs-ckeditor) - CKEditor plugin, used for [CKEditor](http://ckeditor.com) tests

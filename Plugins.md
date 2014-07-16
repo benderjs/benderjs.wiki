@@ -1,3 +1,12 @@
+- [Plugin types](https://github.com/benderjs/benderjs/wiki/Plugins#Plugin types)
+- [Naming convention](https://github.com/benderjs/benderjs/wiki/Plugins#Naming convention)
+- [Structure of a plugin](https://github.com/benderjs/benderjs/wiki/Plugins#Structure of a plugin)
+- [Custom plugin configuration](https://github.com/benderjs/benderjs/wiki/Plugins#Custom plugin configuration)
+- [Listening to events](https://github.com/benderjs/benderjs/wiki/Plugins#Listening to events)
+- [Dependency check](https://github.com/benderjs/benderjs/wiki/Plugins#Dependency check)
+
+---
+
 Bender [server](https://github.com/benderjs/benderjs/wiki/Server) part is based on [broadway](https://github.com/flatiron/broadway) that introduces [Inversion of control](http://en.wikipedia.org/wiki/Inversion_of_control) mechanism to increase modularity, allow easy application extensibility and better composition.
 
 Using broadway's API, you can create custom plugins that have full access to application`s core and modules.

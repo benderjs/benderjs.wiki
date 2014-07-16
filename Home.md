@@ -14,7 +14,7 @@ Welcome to the Bender.js wiki!
 - Reporters
 - Test builders
 - Page builders
-- Events
+- [Events](https://github.com/benderjs/benderjs/wiki/Events)
 - URLs
 
 ## Test framework adapters

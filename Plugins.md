@@ -1,9 +1,9 @@
-- [Plugin types](https://github.com/benderjs/benderjs/wiki/Plugins#Plugin types)
-- [Naming convention](https://github.com/benderjs/benderjs/wiki/Plugins#Naming convention)
-- [Structure of a plugin](https://github.com/benderjs/benderjs/wiki/Plugins#Structure of a plugin)
-- [Custom plugin configuration](https://github.com/benderjs/benderjs/wiki/Plugins#Custom plugin configuration)
-- [Listening to events](https://github.com/benderjs/benderjs/wiki/Plugins#Listening to events)
-- [Dependency check](https://github.com/benderjs/benderjs/wiki/Plugins#Dependency check)
+- [Plugin types](https://github.com/benderjs/benderjs/wiki/Plugins#plugin-types)
+- [Naming convention](https://github.com/benderjs/benderjs/wiki/Plugins#naming-convention)
+- [Structure of a plugin](https://github.com/benderjs/benderjs/wiki/Plugins#structure-of-a-plugin)
+- [Custom plugin configuration](https://github.com/benderjs/benderjs/wiki/Plugins#custom-plugin configuration)
+- [Listening to events](https://github.com/benderjs/benderjs/wiki/Plugins#listening-to-events)
+- [Dependency check](https://github.com/benderjs/benderjs/wiki/Plugins#dependency-check)
 
 ---
 
@@ -64,7 +64,7 @@ module.exports = {
 
 Explanation:
 
-- `name` - name of the plugin, should follow [naming convention](https://github.com/benderjs/benderjs/wiki/Plugins#Naming convention).
+- `name` - name of the plugin, should follow [naming convention](https://github.com/benderjs/benderjs/wiki/Plugins#naming-convention).
 - `attach` - function called when `bender.use()` method is executed. It's being called in Bender's context, which means by using `this` you can refer to `bender` application, extend it and access it's modules, methods and properties.
 
     Example:

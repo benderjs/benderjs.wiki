@@ -141,10 +141,38 @@ module.exports = {
     }
 
 };
-
 ```
 
-Please note that some of the configuration options names are reserved for Bender core, so in case you really need to use them, please avoid modifying them.
+**Please note**: some of the configuration options names are reserved for Bender core, so in case you really need to use them, please avoid modifying them.
+
+## Listening to events
+
+Bender application inherits from [EventEmitter2](https://github.com/asyncly/EventEmitter2) and uses its API to manage events. There are several [events](https://github.com/benderjs/benderjs/wiki/Events) you can listen to with your custom plugin.
+
+Example:
+```javascript
+module.exports = {
+        name: 'plugin-customPlugin',
+        
+        attach: function () {
+            var bender = this;
+            
+            // extend bender with custom plugin's API
+            bender.customPlugin = {
+                foo: function (arg1, arg2) {
+                    // do some stuff
+                }
+            };
+        },
+        
+        init: function () {
+            var bender = this;
+
+            // attach custom listener for 'eventName'
+            bender.on('eventName', bender.customPlugin.foo);
+        }
+    };
+```
 
 ## Dependency check
 

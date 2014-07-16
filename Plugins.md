@@ -1,7 +1,7 @@
 - [Plugin types](https://github.com/benderjs/benderjs/wiki/Plugins#plugin-types)
 - [Naming convention](https://github.com/benderjs/benderjs/wiki/Plugins#naming-convention)
 - [Structure of a plugin](https://github.com/benderjs/benderjs/wiki/Plugins#structure-of-a-plugin)
-- [Custom plugin configuration](https://github.com/benderjs/benderjs/wiki/Plugins#custom-plugin configuration)
+- [Custom plugin configuration](https://github.com/benderjs/benderjs/wiki/Plugins#custom-plugin-configuration)
 - [Listening to events](https://github.com/benderjs/benderjs/wiki/Plugins#listening-to-events)
 - [Dependency check](https://github.com/benderjs/benderjs/wiki/Plugins#dependency-check)
 

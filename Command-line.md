@@ -1,10 +1,10 @@
-- [init]()
-- [clean]()
-- [server run]()
-- [server start]()
-- [server stop]()
-- [server status]()
-- [version]()
+- [init](https://github.com/benderjs/benderjs/wiki/Command-line#init)
+- [clean](https://github.com/benderjs/benderjs/wiki/Command-line#clean)
+- [server run](https://github.com/benderjs/benderjs/wiki/Command-line#server-run)
+- [server start](https://github.com/benderjs/benderjs/wiki/Command-line#server-start)
+- [server stop](https://github.com/benderjs/benderjs/wiki/Command-line#server-stop)
+- [server status](https://github.com/benderjs/benderjs/wiki/Command-line#server-status)
+- [version](https://github.com/benderjs/benderjs/wiki/Command-line#version)
 
 If you want to see more details for any of below commands, execute it with `-h` or `--help` flag.
 

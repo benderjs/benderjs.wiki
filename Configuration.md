@@ -1,3 +1,8 @@
+- [Configuration files](https://github.com/benderjs/benderjs/wiki/Configuration#configuration-files)
+- [Global configuration](https://github.com/benderjs/benderjs/wiki/Configuration#global-configuration)
+- [Configuration load order](https://github.com/benderjs/benderjs/wiki/Configuration#configuration-load-order)
+- [Configuration options](https://github.com/benderjs/benderjs/wiki/Configuration#configuration-options)
+
 ## Configuration files
 
 In order to create an  empty configuration files for your project, type `bender init`. This will create a following structure in your current working directory:

@@ -1,0 +1,50 @@
+Directives are special comments added at the top of the test file. They can be used and defined by plugins.
+
+Example:
+```javascript
+/* bender-tags: foo, bar, baz */
+
+bender.test({...});
+```
+
+## Predefined directives
+### `bender-tags`
+
+List of comma-separated tags describing the test file. These tags will be displayed on the dashboard and used for test filtering.
+
+Example:
+```javascript
+/* bender-tags: foo, bar, baz */
+
+bender.test({...});
+```
+
+### `bender-include`
+
+List of comma-separated paths to JavaScript files that should be included in the test context. Can be used to include some common test data.
+
+This will add a `script` tag pointing `_assets/foo.js` file in the `<head>` section of the test context.
+
+You can use two special tags in a file path:
+- `%BASE_PATH%` - returns a base path of the test's group
+- `%TEST_DIR%` - returns a path to the test's directory
+
+Example:
+```javascript
+/* bender-include: _assets/foo.js, %BASE_PATH%_assets/tools.js */
+
+bender.test({...});
+```
+
+### `bender-ui`
+
+Enum defining the behavior of the UI shown in single test runs i.e. when a test is executed from it's direct URL.
+
+Three modes are available:
+- `show` - display results during entire test file execution (default behavior)
+- `collapsed` - display `Expand the results` button in the top right corner of the test page, the results will expand automatically once the testing is done
+- `none` - do not display anything on the screen until the testing is done, this can be used in tests that are heavily modifying `<body>` tag and its' contents
+
+## Custom directives
+
+It's possible to add and use custom directives within a plugin or a test page. A good practice is to namespace custom directives in case there are several of them used in a single plugin.

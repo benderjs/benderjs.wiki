@@ -50,8 +50,6 @@ Subsequent configuration override options defined in previous one.
 
 Bender has predefined list of configuration options. However, the list of options can be extended by a 3rd party plugin.
 
-More information on how to use values from configuration file in custom plugins can be found on [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins) wiki page.
-
 ### Default options
 
 Below is the list of default Bender configuration options:
@@ -337,3 +335,7 @@ Each test group has multiple configuration options:
 **Default:** 60s
 
 A timeout after which a test will be fetched again or marked as failed (timed-out).
+
+### Custom options
+
+It's possible to use custom configuration options in the plugins. More information on how to use values from the configuration file in custom plugins can be found on [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins) wiki page.

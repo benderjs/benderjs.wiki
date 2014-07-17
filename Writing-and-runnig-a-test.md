@@ -1,0 +1,1 @@
+After [installing](https://github.com/benderjs/benderjs/wiki/Installation) and [configuring](https://github.com/benderjs/benderjs/wiki/Configuration) Bender, it's time to write a test and run it.

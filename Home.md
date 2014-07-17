@@ -6,7 +6,7 @@ Welcome to the Bender.js wiki!
 - Tests
 - Jobs
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
-- Directives
+- [Test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
 - Server
 - Dashboard
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)

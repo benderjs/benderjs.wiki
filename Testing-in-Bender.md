@@ -19,6 +19,7 @@ For this example we'll use [Jasmine](http://jasmine.github.io/) framework to wri
 /tests/
     - assets/
         - helpers.js
+        - results.js
     - script.js
     - html.js
     - html.html
@@ -26,6 +27,12 @@ For this example we'll use [Jasmine](http://jasmine.github.io/) framework to wri
 
 ## Test code
 
+TODO
+
 ## Configuration
 
+TODO
+
 ## Running a test
+
+TODO

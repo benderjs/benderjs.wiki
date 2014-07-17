@@ -4,8 +4,7 @@
 - [Custom plugin configuration](https://github.com/benderjs/benderjs/wiki/Plugins#custom-plugin-configuration)
 - [Listening to events](https://github.com/benderjs/benderjs/wiki/Plugins#listening-to-events)
 - [Dependency check](https://github.com/benderjs/benderjs/wiki/Plugins#dependency-check)
-
----
+- [Custom plugin files](https://github.com/benderjs/benderjs/wiki/Plugins#custom-plugin-files)
 
 Bender [server](https://github.com/benderjs/benderjs/wiki/Server) part is based on [broadway](https://github.com/flatiron/broadway) that introduces [Inversion of control](http://en.wikipedia.org/wiki/Inversion_of_control) mechanism to increase modularity, allow easy application extensibility and better composition.
 
@@ -211,4 +210,34 @@ If one or more dependencies are missing, following message will appear in the co
 ```
 error: Missing module: <dependency_name>
 error: Module <plugin_name> requires: <list_of_dependencies>
+```
+
+## Custom plugin files
+
+Some of the plugins may require loading additional files in the test context. To mark which files should be shared by Bender server, use `files` field in the plugin definition.
+
+Example:
+```javascript
+var path = require('path'),
+    files = [
+        path.join(__dirname, 'custom-script.js'),
+        path.join(__dirname, 'custom-styles.css')
+    ];
+
+module.exports = {
+    name: 'bender-testbuilder-custom',
+    
+    files: files,
+    
+    build: function (data) {
+        // add a custom script to the test context if a custom flag is truthy
+        if (data.customPlugin.foo) {
+            data.parts.push(
+                '<head><script src="' + files[0] + '"></script></head>'
+            );
+        }
+
+        return data;
+    }
+};
 ```

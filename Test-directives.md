@@ -6,17 +6,10 @@
 
 Directives are special comments added at the top of the test file. They can be used and defined by plugins.
 
-Example:
-```javascript
-/* bender-tags: foo, bar, baz */
-
-bender.test({...});
-```
-
 ## Predefined directives
 ### `bender-tags`
 
-List of comma-separated tags describing the test file. These tags will be displayed on the dashboard and used for test filtering.
+List of comma-separated tags describing the test file. These tags will be displayed on the dashboard and used for test filtering mechanism.
 
 Example:
 ```javascript
@@ -27,9 +20,9 @@ bender.test({...});
 
 ### `bender-include`
 
-List of comma-separated paths to JavaScript files that should be included in the test context. Can be used to include some common test data.
+List of comma-separated paths to JavaScript files that should be included in the test context. Can be used to include some common test data or functions.
 
-This will add a `script` tag pointing `_assets/foo.js` file in the `<head>` section of the test context.
+This will add a `script` tag in the `<head>` section of the test context pointing to `_assets/foo.js` file.
 
 You can use two special tags in a file path:
 - `%BASE_PATH%` - returns a base path of the test's group
@@ -44,16 +37,21 @@ bender.test({...});
 
 ### `bender-ui`
 
-Enum defining the behavior of the UI shown in single test runs i.e. when a test is executed from it's direct URL.
+Defines the behavior of the UI displayed in the single test run page i.e. when a test is executed from it's direct URL.
 
 Three modes are available:
-- `show` - display results during entire test file execution (default behavior)
+- `show` - display results during entire test file execution (default behavior when `bender-ui` directive is omitted)
 - `collapsed` - display `Expand the results` button in the top right corner of the test page, the results will expand automatically once the testing is done
-- `none` - do not display anything on the screen until the testing is done, this can be used in tests that are heavily modifying `<body>` tag and its' contents
+- `none` - do not display anything on the screen until the testing is done, this can be used in tests that are heavily modifying `<body>` tag and its' contents, or to avoid spoiling `document.elementFromPoint(x, y)` method's result
 
 ## Custom directives
 
-It's possible to add custom directives and use them within a plugin or a test page. A good practice is to namespace custom directives in case there are several of them used in a single plugin.
+It's possible to add custom directives and use them within a plugin or a test page. A good practice is to namespace custom directives (e.g. in case there are several of them used in a single plugin).
+
+Directive name should follow below naming convention:
+```
+bender-<pluginName>-<propertyName>
+```
 
 Example:
 ```javascript
@@ -68,6 +66,7 @@ custom: {
    bar: 'baz'
 }
 ```
-and added to test's data. This means, it can be accessed from a test builder, page builder or even a test context using `bender.testData` object.
+
+and added to test's data object. This means, it can be accessed from a test builder, page builder or even a test context using `bender.testData` object.
 
 For a better example on how to use custom directives, check the source code of [benderjs-ckeditor](https://github.com/benderjs/benderjs-ckeditor) plugin.

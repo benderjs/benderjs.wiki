@@ -1,3 +1,9 @@
+- [Predefined directives](https://github.com/benderjs/benderjs/wiki/Test-directives#predefined-directives)
+   - [bender-tags](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-tags)
+   - [bender-include](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-include)
+   - [bender-ui](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-ui)
+- [Custom directives](https://github.com/benderjs/benderjs/wiki/Test-directives#custom-directives)
+
 Directives are special comments added at the top of the test file. They can be used and defined by plugins.
 
 Example:
@@ -47,4 +53,21 @@ Three modes are available:
 
 ## Custom directives
 
-It's possible to add and use custom directives within a plugin or a test page. A good practice is to namespace custom directives in case there are several of them used in a single plugin.
+It's possible to add custom directives and use them within a plugin or a test page. A good practice is to namespace custom directives in case there are several of them used in a single plugin.
+
+Example:
+```javascript
+/* bender-custom-foo: bar */
+/* bender-custom-bar: baz */
+```
+
+During the test building process, the above directives will be translated to `custom` object:
+```javascript
+custom: {
+   foo: 'bar',
+   bar: 'baz'
+}
+```
+and added to test's data. This means, it can be accessed from a test builder, page builder or even a test context using `bender.testData` object.
+
+For a better example on how to use custom directives, check the source code of [benderjs-ckeditor](https://github.com/benderjs/benderjs-ckeditor) plugin.

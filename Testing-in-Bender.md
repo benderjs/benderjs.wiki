@@ -12,15 +12,16 @@ For this example we'll use [Jasmine](http://jasmine.github.io/) framework to wri
 ```
 .
 ..
-/app/
-    - core.js
+/lib/
+    - ago.js
 /node_modules/
     - benderjs_jasmine/
 /tests/
-    - core/
-        - 1.js
-        - 2.js
-        - 2.html
+    - assets/
+        - helpers.js
+    - script.js
+    - html.js
+    - html.html
 ```
 
 ## Test code

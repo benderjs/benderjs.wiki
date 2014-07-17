@@ -7,7 +7,7 @@ Triggers when a dashboard connects to Bender's server.
 
 ## `dashboard:disconnect`
 
-Triggers when a dashboard connects from Bender's server.
+Triggers when a dashboard disconnects from Bender's server.
 
 **Params:** 
 - *String* `socketId` - ID of the dashboard's socket e.g. `MYz2wlBEHH46vKJYAAAC`
@@ -24,58 +24,52 @@ Triggers when a client(browser) connects to Bender server.
 
 ## `client:change`
 
-Triggers when a property `ready` of a client(a browser) changes.
+Triggers when a property `ready` of a client(browser) changes.
 
 **Params:**
 - *Object* `client` - client details
-- *String* `client.id` - ID of the client e.g. `82b3810b-d80e-49bb-834e-354aab53b33a`
+- *String* `client.id` - client's ID e.g. `82b3810b-d80e-49bb-834e-354aab53b33a`
 - *String* `client.ua` - client's User Agent e.g. `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.1916.153 Safari/537.36`
 - *String* `client.addr` - client's address e.g. `192.168.1.5:1030`
-- *String* `client.browser` - name of the client's browser e.g. `chrome`
-- *String* `client.version` - major version of the client's browser e.g. `35`
+- *String* `client.browser` - client's browser name e.g. `chrome`
+- *String* `client.version` - client's browser major version e.g. `35`
 - *Boolean* `client.ready` - client's ready state
 
 ## `client:fetch`
 
-Triggers when a connected client asks for a test file
+Triggers when a connected client asks for a test file.
 
 **Params:**
-- *Object* `client` - client object
-- *String* `client.id` - ID of the client e.g. `82b3810b-d80e-49bb-834e-354aab53b33a`
-- *String* `client.ua` - client's User Agent e.g. `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.1916.153 Safari/537.36`
-- *String* `client.addr` - client's address e.g. `192.168.1.5:1030`
-- *String* `client.browser` - name of the client's browser e.g. `chrome`
-- *String* `client.version` - major version of the client's browser e.g. `35`
-- *Boolean* `client.ready` - client's ready state
+Same as in the `client:change` event, plus:
 - *Function* `callback` - callback function that accepts test for a client and triggers a callback on client's side, **used internally - do not execute!**
 
 ## `client:result`
 
-Triggers when client completes a single test/spec(in Jasmine).
+Triggers when a client completes a single test/spec(in Jasmine).
 
 **Params:**
 - *Object* `result` - test result object
-- *Object* `result.client` - client object, same as in the `client:fetch` event
+- *Object* `result.client` - client data, same as in the `client:change` event
 - *String* `result.name` - name of a test e.g. `test foo bar`
-- *String* `result.module` - name of test's parent, could be a QUnit module's name, Jamsine's `describe` name or just ID of a test file e.g. `tests/test/1`
+- *String* `result.module` - name of test's parent, could be a QUnit module's name, Jamsine's `describe` name or just an ID of a test file e.g. `tests/test/1`
 - *Boolean* `result.success` - test success flag
 - *Number* `result.duration` - test duration, in milliseconds
 - *Boolean* `result.ignored` - ignored test flag
-- *String* `result.error` - test error message, if any
+- *String* `result.error` - test error message, if any, otherwise `null`
 
 ## `client:complete`
 
-Triggers when a client completes a whole test file
+Triggers when a client completes a whole test file.
 
 **Params:**
 - *Object* `result` - test result object
-- *Object* `result.client` - client object, same as in the `client:fetch` event
+- *Object* `result.client` - client object, same as in the `client:change` event
 - *String* `result.tbId - ID of a browser's task, used by the database e.g. `Z3kaJUnrLT3RAcvP`
 - *String* `result.jobId - ID of a job, used by the database e.g. `9wEVoMWRKAXwJe9C`
 - *Boolean* `result.success` - test success flag
 - *Number* `result.duration` - test duration, in milliseconds
 - *Boolean* `result.ignored` - ignored test flag
-- *Array* `result.results` - array of results of every test/spec in the file (results look similar to `client:result` event's data)
+- *Array* `result.results` - array of results of every test/spec in the file (a single result look similar to `client:result` event's data)
 
 ## `client:error`
 
@@ -106,9 +100,9 @@ Triggers when the list of browsers changes i.e. when a client connects to/discon
 - *Array* `browsers` - array of `browser`s
 - *Object* `browser` - browser family object
 - *String* `browser.id` - browser's ID, taken from `browsers` array in `bender.js` configuration file e.g. `Chrome`
-- *String* `browser.id` - browser's name, e.g. `chrome`
+- *String* `browser.name` - browser's name, e.g. `chrome`
 - *String* `browser.version` - browser's major version, e.g. `35`
-- *Array* `browser.clients` - array of clients matching this browser, object in this array are similar to `client:fetch` event's data
+- *Array* `browser.clients` - array of clients matching this browser, objects in this array are similar to `client:change` event's data
 
 ## `job:update`
 

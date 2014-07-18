@@ -49,7 +49,8 @@ First, we'll test basic API of our library.
 /* bender-include: %BASE_PATH%assets/helpers.js */
 
 describe( 'Ago', function() {
-    var h = testHelpers; // testHelpers are defined in tests/assets/helpers.js file
+    // testHelpers are defined in tests/assets/helpers.js file
+    var h = testHelpers;
 
     it( 'should add "ago" to window', function() {
         expect( window.ago ).toBeTruthy();

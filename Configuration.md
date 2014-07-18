@@ -328,6 +328,29 @@ Each test group has multiple configuration options:
     */
     ```
     
+- `regressions` - an object defining regressions list, where keys are IDs of the tests and values are regression occurrence condition. Format of the ID is following:
+
+    ```
+    <test_file_ID>#<test_name>
+    ```
+ 
+    For example, if you're aware that a test should fail on a specific browser, you can put a browser version check as the condition. If it's true, a test will be marked as ignored for this specific browser.
+
+    Example:
+    ```javascript
+    tests: {
+        SampleGroup: {
+            basePath: 'tests/',
+            paths: ['one/', 'two/', '!_assets/'],
+            regressions: {
+                'one/foo#test of a feature': 'navigator.userAgent.toLowerCase().indexOf( "trident" ) > -1'
+            }
+        }
+    }
+    ```
+    
+    In this example, `navigator.userAgent.toLowerCase().indexOf( 'trident' ) > -1` code will be evaluated in the test context. If the result is *truthy*, then this specific test is marked as *ignored*.
+
 #### testTimeout
 
 *(Optional)*

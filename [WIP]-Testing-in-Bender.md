@@ -1,11 +1,11 @@
 - [Tests project's structure](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#tests-projects-structure)
 - [Test code](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#test-code)
 - [Configuration](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#configuration)
-- [Running a test](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#running-a-test)
+- [Running the tests](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#running-the-tests)
 
 After successfully [installing](https://github.com/benderjs/benderjs/wiki/Installation) Bender, it's time to write a test, configure and run it.
 
-In this example we'll use [Jasmine](http://jasmine.github.io/) framework to write some tests. To run the tests, you'll need [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine) plugin.
+In this example we'll use [Jasmine](http://jasmine.github.io/) framework to write some tests for a simple JavaScript library. To run the tests, you'll need [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine) plugin.
 
 ## Tests project's structure
 
@@ -26,25 +26,200 @@ The initial structure of the project looks as follows:
     - html.html
 ```
 
-- `/lib/ago.js` - tested script
+- `/lib/ago.js` - tested library
 - `/node_modules/` - npm dependencies
 - `/tests/` - tests driectory
 - `/tests/assets/` - additional scripts used in tests
-- `/tests/script.js` - tests for script's basic API
-- `/tests/html.js` - tests for script's API modifying HTML
+- `/tests/script.js` - tests for library's basic API
+- `/tests/html.js` - tests for library's API that modifies HTML
 - `/tests/html.html` - HTML template for the above test
 
 ## Test code
 
-TODO
+### `script.js`:
+```javascript
+
+/* bender-tags: script */
+/* bender-include: %BASE_PATH%assets/helpers.js */
+
+describe( 'Ago', function() {
+    var h = testHelpers;
+
+    it( 'should add "ago" to window', function() {
+        expect( window.ago ).toBeTruthy();
+        expect( typeof window.ago ).toEqual( 'function' );
+    } );
+
+    it( 'should return "1 second ago" if 1 second passed', function() {
+        var now = Date.now();
+
+        expect( ago( now - h.s2ms( 1 ) ) ).toEqual( '1 second ago' );
+    } );
+
+    it( 'should return "x seconds ago" if less than 45 seconds passed', function() {
+        var now = Date.now();
+
+        expect( ago( now ) ).toEqual( '0 seconds ago' );
+        expect( ago( now - h.s2ms( 30 ) ) ).toEqual( '30 seconds ago' );
+        expect( ago( now - h.s2ms( 45 ) ) ).not.toEqual( '45 seconds ago' );
+    } );
+
+    ...
+
+} );
+```
+
+### `html.js`:
+```javascript
+/* bender-tags: html */
+/* bender-include: %BASE_PATH%assets/helpers.js, %BASE_PATH%assets/results.js */
+
+var oldNow;
+
+beforeEach( function() {
+	oldNow = Date.now;
+
+	Date.now = function() {
+		return +new Date( '18 July 2014' );
+	};
+} );
+
+afterEach( function() {
+	Date.now = oldNow;
+} );
+
+describe( 'Ago', function() {
+	var h = testHelpers,
+		r = testResults;
+
+	it( 'should replace date in single element matching passed selector', function() {
+		ago( '#date', false );
+		expect(
+			h.replaceWhitespaces( document.getElementById( 'date' ).outerHTML )
+		).toEqual(
+			h.replaceWhitespaces( r.id )
+		);
+	} );
+
+	it( 'should replace dates in multiple elements matching passed selector', function() {
+		ago( '.dates li' );
+		expect(
+			h.replaceWhitespaces( document.querySelector( '.dates' ).outerHTML )
+		).toEqual(
+			h.replaceWhitespaces( r.list )
+		);
+	} );
+} );
+```
+
+### `html.html`:
+```html
+<ul class="dates">
+	<li>Wed, 09 Aug 1995 00:00:00 GMT</li>
+	<li>Aug 9, 1995</li>
+	<li>lorem ispum dolor sit amet</li>
+	<li>807919200000</li>
+	<li><span>foo</span></li>
+</ul>
+
+<div id="date">Aug 9, 1995</div>
+```
 
 ## Configuration
 
-TODO
+Now it's time to configure Bender to execute the tests.
 
-## Running a test
+Initialize Bender in current working directory with:
+```
+$ bender init
+```
 
-TODO
+Now modify newly created `bender.js` file.
+
+### `applications`
+We need to add our library to `applications` list:
+```javascript
+applications: {
+    ago: {
+        path: 'lib/',
+        files: [
+            'ago.js'
+        ]
+    }
+}
+```
+This will cause Bender to include `lib/ago.js` file in the test context of the tests.
+
+### `framework` and `plugins`
+
+We need to load and configure Jasmine test framework adapter - `benderjs-jasmine`:
+```javascript
+framework: 'jasmine',
+plugins: [ 'benderjs-jasmine' ],
+```
+
+### `tests`
+
+Finally, we have to configure our test group:
+```javascript
+tests: {
+    Core: {
+        applications: [ 'ago' ],
+        basePath: 'tests/',
+        paths: [
+            '/',
+            '!assets/'
+        ]
+    }
+}
+```
+We add `ago` to applications list, set basePath to `tests/` directory and and use `/` path as the directory containing our tests. Finally, we mark `assets/` directory to be excluded using `!` at the beginning of the path.
+
+Complete configuration file should look as follows:
+```javascript
+var config = {
+	applications: {
+		ago: {
+			path: 'lib/',
+			files: [
+				'ago.js'
+			]
+		}
+	},
+
+	framework: 'jasmine',
+
+	plugins: [ 'benderjs-jasmine' ],
+
+	tests: {
+		Core: {
+			applications: [ 'ago' ],
+			basePath: 'tests/',
+			paths: [
+				'/',
+				'!assets/'
+			]
+		}
+	}
+};
+
+module.exports = config;
+```
+
+## Running the tests
+
+Having the tests and Bender configuration ready, it's time to launch some tests.
+
+First, start Bender server with command:
+```
+bender server start
+```
+or
+```
+bender server run
+```
+
+Now open `http://localhost:1030` URL in your browsers. You should see Bender Dashboard with our tests on the list. To run them, press `Start tests` button or press one of them to lauch a test separately.
 
 ---
 

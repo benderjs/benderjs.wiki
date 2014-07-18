@@ -38,6 +38,10 @@ The initial structure of the project looks as follows:
 
 ## Test code
 
+Now let's write some tests.
+
+First, we'll test basic API of our library.
+
 ### `script.js`:
 ```javascript
 
@@ -45,7 +49,7 @@ The initial structure of the project looks as follows:
 /* bender-include: %BASE_PATH%assets/helpers.js */
 
 describe( 'Ago', function() {
-    var h = testHelpers;
+    var h = testHelpers; // testHelpers are defined in tests/assets/helpers.js file
 
     it( 'should add "ago" to window', function() {
         expect( window.ago ).toBeTruthy();
@@ -66,10 +70,16 @@ describe( 'Ago', function() {
         expect( ago( now - h.s2ms( 45 ) ) ).not.toEqual( '45 seconds ago' );
     } );
 
-    ...
+    (...)
 
 } );
 ```
+
+Starting from the first line, we define some tags for this file using [bender-tags](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-tags) directive. Those will be shown on the Dashboard. 
+
+Then, we add some helper functions stored in `tests/assets/helpers.js` file using [bender-includes](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-includess) directive. `%BASE_PATH%` tag will be replaced with current test group's `basePath`.
+
+Finally, we write some tests using Jasmine's API.
 
 ### `html.js`:
 ```javascript
@@ -114,6 +124,8 @@ describe( 'Ago', function() {
 } );
 ```
 
+This test looks pretty similar to the previous one. The only addition is `assets/results.js` file included.
+
 ### `html.html`:
 ```html
 <ul class="dates">
@@ -126,6 +138,8 @@ describe( 'Ago', function() {
 
 <div id="date">Aug 9, 1995</div>
 ```
+
+Here's the HTML template that will be used in the test's context. Above markup will be added to `<body>` section using `dom-combiner`. You should check [dom-combiner's project page](https://github.com/benderjs/dom-combiner) to see how it works.
 
 ## Configuration
 

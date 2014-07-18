@@ -3,6 +3,7 @@ Welcome to the Bender.js wiki!
 - About
 - [Installation](https://github.com/benderjs/benderjs/wiki/Installation)
 - [Configuration](https://github.com/benderjs/benderjs/wiki/Configuration)
+- [Testing in Bender](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender)
 - Tests
 - Jobs
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)

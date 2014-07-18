@@ -1,4 +1,4 @@
-- [Test project](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#tests-project)
+- [Test project](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#test-project)
 - [Tests project's structure](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#tests-projects-structure)
 - [Test code](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#test-code)
 - [Configuration](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#configuration)

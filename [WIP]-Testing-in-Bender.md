@@ -1,13 +1,15 @@
-- [Tests project's structure](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#tests-projects-structure)
+- [Project's structure](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#projects-structure)
 - [Test code](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#test-code)
 - [Configuration](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#configuration)
 - [Running the tests](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender#running-the-tests)
 
 After successfully [installing](https://github.com/benderjs/benderjs/wiki/Installation) Bender, it's time to write a test, configure and run it.
 
-In this example we'll use [Jasmine](http://jasmine.github.io/) framework to write some tests for a simple JavaScript library. To run the tests, you'll need [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine) plugin.
+In this example we'll use [Jasmine](http://jasmine.github.io/) framework to write some tests for a simple JavaScript library.
 
-## Tests project's structure
+To run the tests, you'll need [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine) plugin. Check its [README.md](https://github.com/benderjs/benderjs-jasmine/blob/master/README.md) file for installation instructions.
+
+## Project's structure
 
 The initial structure of the project looks as follows:
 ```
@@ -27,9 +29,9 @@ The initial structure of the project looks as follows:
 ```
 
 - `/lib/ago.js` - tested library
-- `/node_modules/` - npm dependencies
-- `/tests/` - tests driectory
-- `/tests/assets/` - additional scripts used in tests
+- `/node_modules/` - directory containing NPM dependencies
+- `/tests/` - directory with tests and assets
+- `/tests/assets/` - additional files used in tests
 - `/tests/script.js` - tests for library's basic API
 - `/tests/html.js` - tests for library's API that modifies HTML
 - `/tests/html.html` - HTML template for the above test
@@ -134,10 +136,9 @@ Initialize Bender in current working directory with:
 $ bender init
 ```
 
-Now modify newly created `bender.js` file.
+and modify newly created `bender.js` file:
 
-### `applications`
-We need to add our library to `applications` list:
+First, add our library to the `applications` list:
 ```javascript
 applications: {
     ago: {
@@ -148,19 +149,16 @@ applications: {
     }
 }
 ```
-This will cause Bender to include `lib/ago.js` file in the test context of the tests.
+This will cause Bender to include `lib/ago.js` file in the test context.
 
-### `framework` and `plugins`
-
-We need to load and configure Jasmine test framework adapter - `benderjs-jasmine`:
+Then, configure test framework adapter by choosing `jasmine` as a default framework and adding `benderjs-jasmine` to the `plugins` list:
 ```javascript
 framework: 'jasmine',
+
 plugins: [ 'benderjs-jasmine' ],
 ```
 
-### `tests`
-
-Finally, we have to configure our test group:
+Finally, configure the test group, let's name it `Core`:
 ```javascript
 tests: {
     Core: {
@@ -173,7 +171,7 @@ tests: {
     }
 }
 ```
-We add `ago` to applications list, set basePath to `tests/` directory and and use `/` path as the directory containing our tests. Finally, we mark `assets/` directory to be excluded using `!` at the beginning of the path.
+Here we add `ago` to the applications list, set the `basePath` to `tests/` directory and and use `/` path as the directory containing our tests. Finally, we mark `assets/` directory to be excluded using `!` at the beginning of its path.
 
 Complete configuration file should look as follows:
 ```javascript
@@ -219,7 +217,7 @@ or
 bender server run
 ```
 
-Now open `http://localhost:1030` URL in your browsers. You should see Bender Dashboard with our tests on the list. To run them, press `Start tests` button or press one of them to lauch a test separately.
+Now open `http://localhost:1030` URL in your browsers. You should see Bender Dashboard with our tests on the list. To run them, press `Start tests` button or press one of the IDs to lauch a test separately.
 
 ---
 

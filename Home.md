@@ -11,7 +11,7 @@ Welcome to the Bender.js wiki!
 - Server
 - Dashboard
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)
-- Framework adapters
+- [Framework adapters](https://github.com/benderjs/benderjs/wiki/Framework-adapters)
 - Reporters
 - Test builders
 - Page builders

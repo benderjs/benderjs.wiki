@@ -1,8 +1,11 @@
+- [Overview](https://github.com/benderjs/benderjs/wiki/Test-directives#overview)
 - [Predefined directives](https://github.com/benderjs/benderjs/wiki/Test-directives#predefined-directives)
    - [bender-tags](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-tags)
    - [bender-include](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-include)
    - [bender-ui](https://github.com/benderjs/benderjs/wiki/Test-directives#bender-ui)
 - [Custom directives](https://github.com/benderjs/benderjs/wiki/Test-directives#custom-directives)
+
+## Overview
 
 Directives are special comments added at the top of the test file. They can be used and defined by plugins.
 

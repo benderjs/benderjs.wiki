@@ -36,15 +36,15 @@ Data object contains multiple information about a test group.
 
 Some of them are taken from the configuration file:
 
-- `name` - name of the group
-- `basePath` - the group's base path
-- `paths` - a list of the group's paths
-- `framework` - name of a test framework used in this group
-- `applications` - a list of the applications used in this group, if any
+- *String* `name` - name of the group
+- *String* `basePath` - the group's base path
+- *Array* `paths` - a list of the group's paths
+- *String* `framework` - name of a test framework used in this group
+- *Array* `applications` - a list of the applications used in this group, if any
 
 Besides the information taken from the config, there are two more important fields:
-- `files` - a list of files located in the group's paths
-- `tests` - a list of tests already created for the group, e.g. using default test builders
+- *Array* `files` - a list of files located in the group's paths
+- *Object* `tests` - a list of tests already created for the group, e.g. using default test builders
 
 There could be more properties available added by custom test builders. Please check custom test builder's documentation for more details.
 

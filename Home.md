@@ -9,6 +9,7 @@ Welcome to the Bender.js wiki!
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
 - [In-test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
 - Server
+- Server modules
 - Dashboard
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)
 - [Framework adapters](https://github.com/benderjs/benderjs/wiki/Framework-adapters)

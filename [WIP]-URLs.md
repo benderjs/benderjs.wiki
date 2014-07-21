@@ -14,33 +14,135 @@ TODO
 
 ### `/tests`
 
-TODO
+Returns a JSON Object containing a list of all of the tests available.
 
-### `/tests/<testDirectoryPath>/`
+Example:
+```javascript
+// GET /tests
+{
+    "test": [
+        {
+            "id": "tests/html",
+            "group": "Core",
+            "tags": [
+                "tests",
+                "html"
+            ]
+        },
+        {
+            "id": "tests/script",
+            "group": "Core",
+            "tags": [
+                "tests",
+                "script"
+            ]
+        },
 
-TODO
+        ...
+    ]
+}
+```
 
-### `/tests/<testID>`
+### `/<testDirectoryPath>/`
 
-TODO
+Redirects to the Dashboard's tests list with a test filter applied to it.
 
-### `/tests/<filePath>`
+Example:
+`/foo/bar/baz/` redirects to `/#tests/baz`
 
-TODO
+### `/<basePath>/<testID>`
 
+Opens a test page with given `testID`. If all of the `basePath`s in the project are the same, the first part of the URL is omitted.
+
+### `/<basePath>/<filePath>`
+
+Returns a file located in the test group directory. If the `filePath` matches a `testID`, it will redirect to a test page. If all of the `basePath`s in the project are the same, the first part of the URL is omitted.
 
 ### `/jobs`
 
-TODO
+Returns a JSON Object containing a list of all of the jobs available. The results of each job are grouped by a browser's version.
 
+Example:
+```javascript
+{
+    "job": [
+        {
+            "browsers": [
+                "chrome"
+            ],
+            "description": "",
+            "created": 1405671598414,
+            "filter": [],
+            "id": "oh2y9k6pLz1KCCYa",
+            "results": [
+                {
+                    "name": "chrome",
+                    "version": 0,
+                    "jobId": "oh2y9k6pLz1KCCYa",
+                    "status": 2,
+                    "retries": 0,
+                    "started": 1405671604066,
+                    "duration": 14,
+                    "total": 2,
+                    "testedVersion": 35,
+                    "testedUA": "Chrome 35.0.1916 / Linux"
+                }
+            ]
+        }
+    ]
+}
+```
 ### POST:`/jobs`
 
-TODO
+Create a new job.
+
+**Params:**
+
+- `browsers` - a list of the browser IDs
+- `tests` - a list of the test IDs 
+- `description` - a description of a job
+- `filter` - a list of tags used to filter the test list while creating this job
 
 ### `/jobs/<jobID>`
 
-TODO
+Returns a JSON Object containing all of the details for a given job ID.
 
+Example:
+```javascript
+{
+    "browsers": [
+        {
+            "name": "chrome",
+            "version": 0
+        }
+    ],
+    "description": "",
+    "created": 1405671598414,
+    "filter": [],
+    "tasks": [
+        {
+            "id": "tests/html",
+            "_id": "WNOOB6Il7pwk6pUG",
+            "jobId": "oh2y9k6pLz1KCCYa",
+            "results": [
+                {
+                    "name": "chrome",
+                    "version": 0,
+                    "jobId": "oh2y9k6pLz1KCCYa",
+                    "status": 2,
+                    "retries": 0,
+                    "started": 1405671604066,
+                    "duration": 5,
+                    "total": 2,
+                    "testedVersion": 35,
+                    "testedUA": "Chrome 35.0.1916 / Linux"
+                }
+            ]
+        }
+    ],
+    "id": "oh2y9k6pLz1KCCYa"
+}
+```
 ### PUT:`/jobs/<jobID>`
 
 TODO
@@ -68,7 +170,6 @@ TODO
 ### `/clients/<UUID>`
 
 TODO
-
 
 ### `/apps/<appID>/<filePath>`
 

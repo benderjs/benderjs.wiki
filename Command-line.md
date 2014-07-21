@@ -1,3 +1,5 @@
+Bender.js exposes a command-line interface. At the moment you can use following commands:
+
 - [init](https://github.com/benderjs/benderjs/wiki/Command-line#init)
 - [clean](https://github.com/benderjs/benderjs/wiki/Command-line#clean)
 - [server run](https://github.com/benderjs/benderjs/wiki/Command-line#server-run)
@@ -10,7 +12,7 @@ If you want to see more details for any of below commands, execute it with `-h` 
 
 ## init
 
-Initializes Bender for current working directory. It means that the basic file structure required by Bender is created:
+Initializes Bender in current working directory. It means that the basic file structure required by Bender is created:
 - `/.bender/` directory - contains cache, databases, and local configuration file
 - `/.bender/bender.js` file - contains local configuration for the project
 - `/bender.js` file - project's Bender configuration
@@ -27,7 +29,7 @@ It does not affect Bender's local and project configurations.
 
 ## server run
 
-Starts Bender server in verbose mode - all the logs and errors will be logged on `STDOUT`.
+Starts Bender server in verbose mode - all the logs and errors will be logged to `STDOUT`.
 
 This command accepts following options:
 - `-p` or `--port` - port on which the server will listen, default: `1030`

@@ -77,4 +77,6 @@ Example data object:
 
 A test builder can alter the data object i.e. extend it, remove files from the list, modify or add new tests etc.
 
-It should return the received data object or a promise (Promises/A+ compatible) for this object if a part of the test builder's code works asynchronously.
+It should return the received data object or a promise for this object if a part of the test builder's code works asynchronously.
+
+The promise should be compatible with [Promises/A+ specification](http://promisesaplus.com/).

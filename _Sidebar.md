@@ -8,10 +8,7 @@
 
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
 - [In-test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
-- Tests
 - Jobs
-- Server
-- Dashboard
 
 ## Development
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)

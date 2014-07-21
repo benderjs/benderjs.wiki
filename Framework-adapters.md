@@ -53,7 +53,7 @@ Test framework adapter should add two function to `bender` namespace: `start` an
 
 ## API to call
 
-### `bender.result( result )`
+### `bender.result(result)`
 
 **Params**:
 - *Object* `result` - result object
@@ -65,7 +65,7 @@ Test framework adapter should add two function to `bender` namespace: `start` an
 
 Function should be executed to notify Bender that a single test is complete.
 
-### `bedner.next( result )`
+### `bedner.next(result)`
 
 **Params**:
 - *Object* `result` - result object
@@ -79,7 +79,7 @@ Function should be executed to notify Bender that the whole test file is complet
 
 ## Other useful APIs
 
-### `bender.addListener( target, type, handler )`
+### `bender.addListener(target, type, handler)`
 
 **Params**:
 - *Element* `target` - target element receiving an event
@@ -88,7 +88,7 @@ Function should be executed to notify Bender that the whole test file is complet
 
 Adds an event listener to a specified target, works with IE8.
 
-### `bender.removeListener( target, type, handler )`
+### `bender.removeListener(target, type, handler)`
 
 **Params**:
 - *Element* `target` - target element receiving an event

@@ -13,7 +13,7 @@ Welcome to the Bender.js wiki!
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)
 - [Framework adapters](https://github.com/benderjs/benderjs/wiki/Framework-adapters)
 - [Reporters](https://github.com/benderjs/benderjs/wiki/Reporters)
-- Test builders
+- [Test builders](https://github.com/benderjs/benderjs/wiki/Test-builders)
 - Page builders
 - [Events](https://github.com/benderjs/benderjs/wiki/Events)
 - URLs

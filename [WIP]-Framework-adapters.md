@@ -1,8 +1,13 @@
-- [Startup]()
-- [Regression handling]()
-- [Single test execution]()
-- [API to expose]()
-- [Useful API]()
+- [Overview](https://github.com/benderjs/benderjs/wiki/Framework-adapters#overview)
+- [Startup](https://github.com/benderjs/benderjs/wiki/Framework-adapters#startup)
+- [Regression handling](https://github.com/benderjs/benderjs/wiki/Framework-adapters#regression-handling)
+- [Single test execution](https://github.com/benderjs/benderjs/wiki/Framework-adapters#single-test-execution)
+- [API to expose](https://github.com/benderjs/benderjs/wiki/Framework-adapters#api-to-expose)
+- [Useful API](https://github.com/benderjs/benderjs/wiki/Framework-adapters#useful-api)
+
+## Overview
+
+A framework adapter is a plugin that wraps and configures a testing framework runner in order to make it work and communicate with Bender.js.
 
 ## Startup
 

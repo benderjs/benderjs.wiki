@@ -1,6 +1,16 @@
 ## What is Bender.js?
 
-Bender.js is a tool for distributed JavaScript testing.
+Bender.js is a tool for distributed JavaScript testing on multiple browsers.
+
+Currently supported browsers are:
+- Desktop
+    - Firefox
+    - Chrome
+    - Opera
+    - Safari
+    - Internet Explorer 8+
+- Mobile
+    - ???
 
 It was originally created as a testing platform for [CKSource](http://cksource.com) products: 
 
@@ -11,19 +21,11 @@ It consists of the Server written in [Node.js](http://nodejs.org) and the Dashbo
 
 It's easy to customize, highly configurable and extensible thanks to [plugins](https://github.com/benderjs/benderjs/wiki/Plugins) mechanism.
 
-## Supported browsers
-
-- Firefox
-- Chrome
-- Opera
-- Safari
-- Internet Explorer 8+
-
 ## Available test frameworks
 
-- [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine)
-- [benderjs-qunit](https://github.com/benderjs/benderjs-qunit)
-- [benderjs-yui](https://github.com/benderjs/benderjs-yui)
+- [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine) - adapter for [Jasmine](http://jasmine.github.io)
+- [benderjs-qunit](https://github.com/benderjs/benderjs-qunit) - adapter for [QUnit](http://qunitjs.com)
+- [benderjs-yui](https://github.com/benderjs/benderjs-yui) - adapter for [YUI3](http://yuilibrary.com/yui/docs/test/)
 
 ## Available plugins
 

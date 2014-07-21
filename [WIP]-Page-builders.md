@@ -17,7 +17,7 @@ module.exports = {
 
     build: function (data) {
 
-        // alter the data i.e. add some html to the data.parts array
+        // alter the data i.e. add some HTML to the data.parts array
 
         return data;
     }
@@ -35,6 +35,8 @@ Data object contains all the information about a test:
 - `framework` - the test's framework
 - `applications` - a list of the applications used in the test
 - `group` - name of the test's group
+
+It could contain some other information added by the [test builders](https://github.com/benderjs/benderjs/wiki/Test-builders).
 
 There's also an additional field called `parts`. It's an array containing bits of HTML code that will be combined into a single HTML - a test page - using [dom-combiner](https://github.com/benderjs/dom-combiner).
 

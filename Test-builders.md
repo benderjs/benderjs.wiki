@@ -50,24 +50,29 @@ There could be more properties available added by custom test builders. Please c
 
 Example data object:
 ```javascript
-{ applications: [ 'ago' ],
-  basePath: 'tests/',
-  paths: [ '/', '!assets/' ],
-  tests: 
-   { 'tests/html': 
-      { id: 'tests/html',
-        html: 'tests/html.html',
-        js: 'tests/html.js',
-        tags: [ 'tests', 'html' ],
-        include: '%BASE_PATH%assets/helpers.js,%BASE_PATH%assets/results.js' },
-     'tests/script': 
-      { id: 'tests/script',
-        js: 'tests/script.js',
-        tags: [ 'tests', 'script' ],
-        include: '%BASE_PATH%assets/helpers.js' } },
-  name: 'Core',
-  framework: 'jasmine',
-  files: [] }
+{
+    applications: [ 'ago' ],
+    basePath: 'tests/',
+    paths: [ '/', '!assets/' ],
+    tests: {
+        'tests/html': {
+            id: 'tests/html',
+            html: 'tests/html.html',
+            js: 'tests/html.js',
+            tags: [ 'tests', 'html' ],
+            include: '%BASE_PATH%assets/helpers.js,%BASE_PATH%assets/results.js'
+        },
+        'tests/script': {
+            id: 'tests/script',
+            js: 'tests/script.js',
+            tags: [ 'tests', 'script' ],
+            include: '%BASE_PATH%assets/helpers.js'
+        }
+    },
+    name: 'Core',
+    framework: 'jasmine',
+    files: []
+}
 ```
 
 A test builder can alter the data object i.e. extend it, remove files from the list, modify or add new tests etc.

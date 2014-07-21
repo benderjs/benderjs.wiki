@@ -18,3 +18,15 @@ It's easy to customize, highly configurable and extensible thanks to [plugins](h
 - Opera
 - Safari
 - Internet Explorer 8+
+
+## Available test frameworks
+
+- [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine)
+- [benderjs-qunit](https://github.com/benderjs/benderjs-qunit)
+- [benderjs-yui](https://github.com/benderjs/benderjs-yui)
+
+## Available plugins
+
+- [benderjs-amd](https://github.com/benderjs/benderjs-amd) - basic AMD support
+- [benderjs-ckeditor](https://github.com/benderjs/benderjs-ckeditor) - CKEditor plugin, used for [CKEditor](http://ckeditor.com) tests
+- [benderjs-jquery](https://github.com/benderjs/benderjs-jquery) - creates multiple tests for specified jQuery versions

@@ -12,7 +12,7 @@ Welcome to the Bender.js wiki!
 - Dashboard
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)
 - [Framework adapters](https://github.com/benderjs/benderjs/wiki/Framework-adapters)
-- Reporters
+- [Reporters](https://github.com/benderjs/benderjs/wiki/Reporters)
 - Test builders
 - Page builders
 - [Events](https://github.com/benderjs/benderjs/wiki/Events)

@@ -28,21 +28,22 @@ module.exports = {
 
 Data object contains all the information about a test:
 
-- `id` - the test's ID
-- `js` - a path the test's code
-- `html` - a path to the test's HTML template
-- `tags` - a list of the test's tags
-- `framework` - the test's framework
-- `applications` - a list of the applications used in the test
-- `group` - name of the test's group
+- *String* `id` - the test's ID
+- *String* `group` - name of the test's group
+- *String* `js` - a path to the test's code
+- *String* `html` - a path to the test's HTML template
+- *Array* `tags` - a list of the test's tags
+- *Object* `framework` - the test's framework
+- *Array* `applications` - a list of the applications used in the test
 
 It could contain some other information added by the [test builders](https://github.com/benderjs/benderjs/wiki/Test-builders).
 
-There's also an additional field called `parts`. It's an array containing bits of HTML code that will be combined into a single HTML - a test page - using [dom-combiner](https://github.com/benderjs/dom-combiner).
+There's also an additional field called `parts`. It's an array containing bits of HTML code that will be combined into a single HTML - a test page - using `dom-combiner` (check [dom-combiner's project page](https://github.com/benderjs/dom-combiner) to see how it works).
 
 Example:
 ```javascript
-{ id: 'tests/html',
+{
+    id: 'tests/html',
     html: 'tests/html.html',
     js: 'tests/html.js',
     tags: [ 'tests', 'html' ],
@@ -63,6 +64,7 @@ Example:
         }
     ],
     group: 'Core',
+
     parts: [ ... ] // here you should add new bits of HTML for a test page
 }
 ```

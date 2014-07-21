@@ -1,16 +1,24 @@
 Welcome to the Bender.js wiki!
 
 - About
+
+## Getting started
+
 - [Installation](https://github.com/benderjs/benderjs/wiki/Installation)
 - [Configuration](https://github.com/benderjs/benderjs/wiki/Configuration)
 - [Testing in Bender](https://github.com/benderjs/benderjs/wiki/Testing-in-Bender)
-- Tests
-- Jobs
+
+## Advanced use
+
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
 - [In-test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
+- Tests
+- Jobs
 - Server
-- Server modules
 - Dashboard
+
+## Development
+- Server modules
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)
 - [Framework adapters](https://github.com/benderjs/benderjs/wiki/Framework-adapters)
 - [Reporters](https://github.com/benderjs/benderjs/wiki/Reporters)

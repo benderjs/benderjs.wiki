@@ -1,9 +1,8 @@
-- [`/`](https://github.com/benderjs/benderjs/wiki/Requests#)
 - [`/tests`](https://github.com/benderjs/benderjs/wiki/Requests#tests)
 - [`/<testDirectoryPath>/`](https://github.com/benderjs/benderjs/wiki/Requests#testdirectorypath)
-- `/<basePath>/<testID>`
-- `/<basePath>/<filePath>`
-- `/jobs`
+- [`/<basePath>/<testID>`](https://github.com/benderjs/benderjs/wiki/Requests#basepathtestid)
+- [`/<basePath>/<filePath>`](https://github.com/benderjs/benderjs/wiki/Requests#basepathfilepath)
+- [`/jobs`](https://github.com/benderjs/benderjs/wiki/Requests#postjobs)
 - POST:`/jobs`
 - `/jobs/<jobID>`
 - PUT:`/jobs/<jobID>`
@@ -26,10 +25,6 @@ You can customize that using [command line arguments](https://github.com/benderj
 
 In below URLs the host part is omitted for sake of simplicity.
 The type of the request is `GET` unless otherwise specified.
-
-### `/`
-
-Renders the Dashboard.
 
 ### `/tests`
 

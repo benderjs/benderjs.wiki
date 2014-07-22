@@ -155,32 +155,32 @@ Edits an existing job.
 
 ### DELETE:`/jobs/<jobID>`
 
-TODO
+Removes a job with given `jobID`.
 
 ### `/jobs/<jobID>/restart`
 
-TODO
+Restarts a job with given `jobID`. This will reset all of the results for this job.
 
-### `/jobs/<jobID>/tests/<testID>`
+### `/jobs/<jobID>/tests/<testID/testFile>`
 
-TODO
+Get a test page or a test's file from the snapshot stored in a job with given `jobID`.
 
 ### `/jobs/<jobID>/apps/<filePath>`
 
-TODO
+Get an applications' file from the shapshot stored in a job with given `jobID`. This works only for applications stored locally - proxied application won't be stored in a snapshot.
 
 ### `/capture`
 
-TODO
+Redirects to a client's capture page. See below.
 
 ### `/clients/<UUID>`
 
-TODO
+Client's capture page. It's used to capture a browser to execute tests from the jobs.
 
 ### `/apps/<appID>/<filePath>`
 
-TODO
+Returns a file for an application with a given `appID`.
 
 ### `/plugins/<filePath>`
 
-TODO
+Returns a file for a plugin.

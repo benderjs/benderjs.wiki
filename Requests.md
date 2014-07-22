@@ -8,12 +8,12 @@
 - [PUT:`/jobs/<jobID>`](https://github.com/benderjs/benderjs/wiki/Requests#putjobsjobid)
 - [DELETE:`/jobs/<jobID>`](https://github.com/benderjs/benderjs/wiki/Requests#deletejobsjobid)
 - [`/jobs/<jobID>/restart`](https://github.com/benderjs/benderjs/wiki/Requests#jobsjobidrestart)
-- `/jobs/<jobID>/tests/<testID/testFile>`
-- `/jobs/<jobID>/apps/<filePath>`
-- `/capture`
-- `/clients/<UUID>`
-- `/apps/<appID>/<filePath>`
-- `/plugins/<filePath>`
+- [`/jobs/<jobID>/tests/<testID/testFile>`](https://github.com/benderjs/benderjs/wiki/Requests#jobsjobidteststestidtestfile)
+- [`/jobs/<jobID>/apps/<filePath>`](https://github.com/benderjs/benderjs/wiki/Requests#jobsjobidappsfilepath)
+- [`/capture`](https://github.com/benderjs/benderjs/wiki/Requests#capture)
+- [`/clients/<UUID>`](https://github.com/benderjs/benderjs/wiki/Requests#clientsuuid)
+- [`/apps/<appID>/<filePath>`](https://github.com/benderjs/benderjs/wiki/Requests#appsappidfilepath)
+- [`/plugins/<filePath>`](https://github.com/benderjs/benderjs/wiki/Requests#pluginsfilepath)
 
 ## Host
 

@@ -18,4 +18,4 @@
 - [Page builders](https://github.com/benderjs/benderjs/wiki/Page-builders)
 - [Events](https://github.com/benderjs/benderjs/wiki/Events)
 - Server modules
-- URLs
+- [Requests](https://github.com/benderjs/benderjs/wiki/Requests)

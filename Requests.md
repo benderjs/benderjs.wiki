@@ -1,6 +1,6 @@
-- [`/`](https://github.com/benderjs/benderjs/wiki/Requests)
-- `/tests`
-- `/<testDirectoryPath>/`
+- [`/`](https://github.com/benderjs/benderjs/wiki/Requests#)
+- [`/tests`](https://github.com/benderjs/benderjs/wiki/Requests#tests)
+- [`/<testDirectoryPath>/`](https://github.com/benderjs/benderjs/wiki/Requests#testdirectorypath)
 - `/<basePath>/<testID>`
 - `/<basePath>/<filePath>`
 - `/jobs`

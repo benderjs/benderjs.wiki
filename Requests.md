@@ -108,7 +108,7 @@ Example:
 ```
 ### POST:`/jobs`
 
-Create a new job.
+Creates a new job.
 
 **Params:**
 
@@ -117,6 +117,22 @@ Create a new job.
 - `description` - a description of a job
 - `filter` - a list of tags used to filter the test list while creating this job
 
+Returns a JSON object containing success status and a new job's ID.
+
+Example:
+```javascript
+// POST request:
+{
+    description: 'foo',
+    browsers: [ 'chrome', 'firefox' ]
+}
+
+// Response:
+{
+    success: true,
+    id: 'AYIlcxZa1i1nhLox'
+}
+```
 ### `/jobs/<jobID>`
 
 Returns a JSON Object containing all of the details for a given job ID.
@@ -166,13 +182,34 @@ Edits an existing job.
 - *String* `description` - a new description for a job
 - *Array* `browsers` - a new list of a job's browsers names
 
+Returns a JSON Object containing modified job's data.
+
 ### DELETE:`/jobs/<jobID>`
 
 Removes a job with given `jobID`.
 
+Returns a JSON object containing success status and a deleted job's ID.
+
+Example:
+```javascript
+{
+    success: true,
+    id: 'AYIlcxZa1i1nhLox'
+}
+```
 ### `/jobs/<jobID>/restart`
 
 Restarts a job with given `jobID`. This will reset all of the results for this job.
+
+Returns a JSON object containing success status and a restarted job's ID.
+
+Example:
+```javascript
+{
+    success: true,
+    id: 'AYIlcxZa1i1nhLox'
+}
+```
 
 ### `/jobs/<jobID>/tests/<testID/testFile>`
 
@@ -188,7 +225,7 @@ Redirects to a client's capture page. See below.
 
 ### `/clients/<UUID>`
 
-Client's capture page. It's used to capture a browser to execute tests from the jobs.
+Client's capture page. It's used to execute tests from the jobs.
 
 ### `/apps/<appID>/<filePath>`
 

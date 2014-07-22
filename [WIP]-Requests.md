@@ -4,13 +4,14 @@ By default Bender's server listens on `http://localhost:1030`.
 
 You can customize that using [command line arguments](https://github.com/benderjs/benderjs/wiki/Command-line#server-run) added to `bender server run` and `bender server start` commands.
 
-## URLs
+## Requests
 
-In below URLs the host is omitted for sake of simplicity.
+In below URLs the host part is omitted for sake of simplicity.
+The type of the request is `GET` unless otherwise specified.
 
 ### `/`
 
-TODO
+Renders the Dashboard.
 
 ### `/tests`
 
@@ -52,7 +53,7 @@ Example:
 
 ### `/<basePath>/<testID>`
 
-Opens a test page with given `testID`. If all of the `basePath`s in the project are the same, the first part of the URL is omitted.
+Opens a test page with given `testID`. If all of the `basePath`s in the project are the same, the first part of the URL will be omitted.
 
 ### `/<basePath>/<filePath>`
 
@@ -145,7 +146,12 @@ Example:
 ```
 ### PUT:`/jobs/<jobID>`
 
-TODO
+Edits an existing job.
+
+**Params:**
+
+- `description`
+- `browsers`
 
 ### DELETE:`/jobs/<jobID>`
 

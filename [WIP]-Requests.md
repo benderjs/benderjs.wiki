@@ -1,3 +1,21 @@
+- [`/`](https://github.com/benderjs/benderjs/wiki/Requests)
+- `/tests`
+- `/<testDirectoryPath>/`
+- `/<basePath>/<testID>`
+- `/<basePath>/<filePath>`
+- `/jobs`
+- POST:`/jobs`
+- `/jobs/<jobID>`
+- PUT:`/jobs/<jobID>`
+- DELETE:`/jobs/<jobID>`
+- `/jobs/<jobID>/restart`
+- `/jobs/<jobID>/tests/<testID/testFile>`
+- `/jobs/<jobID>/apps/<filePath>`
+- `/capture`
+- `/clients/<UUID>`
+- `/apps/<appID>/<filePath>`
+- `/plugins/<filePath>`
+
 ## Host
 
 By default Bender's server listens on `http://localhost:1030`.

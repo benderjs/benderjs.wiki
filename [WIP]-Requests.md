@@ -150,8 +150,8 @@ Edits an existing job.
 
 **Params:**
 
-- `description`
-- `browsers`
+- *String* `description` - a new description for a job
+- *Array* `browsers` - a new list of a job's browsers names
 
 ### DELETE:`/jobs/<jobID>`
 

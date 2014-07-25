@@ -7,7 +7,7 @@
 ## Advanced use
 
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
-- [In-test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
+- [Test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
 - Jobs
 
 ## Development

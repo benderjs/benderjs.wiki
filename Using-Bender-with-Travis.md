@@ -1,7 +1,4 @@
-# Using Bender with Travis
-
 You can run your tests in Bender using [Travis CI](https://travis-ci.org/)! 
-
 
 ## Configure Bender
 

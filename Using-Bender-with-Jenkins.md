@@ -1,5 +1,3 @@
-# Using Bender with Jenkins
-
 You can run your tests in Bender using [Jenkins CI](http://jenkins-ci.org/)!
 
 ## Configure Jenkins

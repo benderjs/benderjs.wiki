@@ -9,6 +9,7 @@
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
 - [Test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
 - Jobs
+- [Using Bender with Travis](https://github.com/benderjs/benderjs/wiki/Using-Bender-with-Travis)
 
 ## Development
 - [Plugins](https://github.com/benderjs/benderjs/wiki/Plugins)

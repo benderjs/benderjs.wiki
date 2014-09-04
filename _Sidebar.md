@@ -8,7 +8,6 @@
 
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
 - [Test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
-- Jobs
 - [Using Bender with Travis](https://github.com/benderjs/benderjs/wiki/Using-Bender-with-Travis)
 - [Using Bender with Jenkins](https://github.com/benderjs/benderjs/wiki/Using-Bender-with-Jenkins)
 

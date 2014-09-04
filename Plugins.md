@@ -12,12 +12,13 @@ Using broadway's API, you can create custom plugins that have full access to app
 
 ## Plugin types
 
-There are four basic types of plugins defined:
+There are five basic types of plugins defined:
 
 - [framework](https://github.com/benderjs/benderjs/wiki/Framework adapters) - adapter for a test framework
 - [reporter](https://github.com/benderjs/benderjs/wiki/Reporters) - server log reporter
-- [testbuilder](https://github.com/benderjs/benderjs/wiki/Test builders) - test builder
+- [testbuilder](https://github.com/benderjs/benderjs/wiki/Test builders) - test file builder
 - [pagebuilder](https://github.com/benderjs/benderjs/wiki/Page builders) - test page builder
+- [preprocessor](https://github.com/benderjs/benderjs/wiki/Preprocessors) - code pre-processor
 
 However, you can create a plugin that does not fit to any of the above groups.
 You can also create a plugin that combines 2 or more of the above, [benderjs-jquery](https://gihub.com/benderjs/benderjs-jquery) plugin is a good example of that approach - it consists of a `pagebuilder` and a `testbuilder`.

@@ -1,18 +1,22 @@
-## `dashboard:register`
+## Dashboard
+
+### `dashboard:register`
 
 Triggers when a dashboard connects to Bender's server.
 
 **Params:** 
 - *String* `socketId` - ID of the dashboard's socket e.g. `MYz2wlBEHH46vKJYAAAC`
 
-## `dashboard:disconnect`
+### `dashboard:disconnect`
 
 Triggers when a dashboard disconnects from Bender's server.
 
 **Params:** 
 - *String* `socketId` - ID of the dashboard's socket e.g. `MYz2wlBEHH46vKJYAAAC`
 
-## `client:register`
+## Client
+
+### `client:register`
 
 Triggers when a client(browser) connects to Bender server.
 
@@ -22,7 +26,19 @@ Triggers when a client(browser) connects to Bender server.
 - *String* `client.ua` - client's User Agent e.g. `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.1916.153 Safari/537.36`
 - *String* `client.addr` - client's address e.g. `192.168.1.5:1030`
 
-## `client:change`
+### `client:afterRegister`
+
+TODO
+
+### `client:run`
+
+TODO
+
+### `client:getTask`
+
+TODO
+
+### `client:change`
 
 Triggers when a property `ready` of a client(browser) changes.
 
@@ -35,15 +51,7 @@ Triggers when a property `ready` of a client(browser) changes.
 - *String* `client.version` - client's browser major version e.g. `35`
 - *Boolean* `client.ready` - client's ready state
 
-## `client:fetch`
-
-Triggers when a connected client asks for a test file.
-
-**Params:**
-Same as in the `client:change` event, plus:
-- *Function* `callback` - callback function that accepts test for a client and triggers a callback on client's side, **used internally - do not execute!**
-
-## `client:result`
+### `client:result`
 
 Triggers when a client completes a single test/spec(in Jasmine).
 
@@ -57,7 +65,7 @@ Triggers when a client completes a single test/spec(in Jasmine).
 - *Boolean* `result.ignored` - ignored test flag
 - *String* `result.error` - test error message, if any, otherwise `null`
 
-## `client:complete`
+### `client:complete`
 
 Triggers when a client completes a whole test file.
 
@@ -71,28 +79,30 @@ Triggers when a client completes a whole test file.
 - *Boolean* `result.ignored` - ignored test flag
 - *Array* `result.results` - array of results of every test/spec in the file (a single result look similar to `client:result` event's data)
 
-## `client:error`
+### `client:error`
 
 Triggers when an error occurs on a client's side.
 
 **Params:**
 - *String* `message` - Error message
 
-## `client:log`
+### `client:log`
 
 Triggers when a client logs a message.
 
 **Params:**
 - *String* `message` - Log message
 
-## `client:disconnect`
+### `client:disconnect`
 
 Triggers when a client disconnect's from the server.
 
 **Params:**
 - *String* `id` - ID of a client that disconnected
 
-## `browsers:change`
+## Browsers
+
+### `browsers:change`
 
 Triggers when the list of browsers changes i.e. when a client connects to/disconnects from the server.
 
@@ -104,9 +114,27 @@ Triggers when the list of browsers changes i.e. when a client connects to/discon
 - *String* `browser.version` - browser's major version, e.g. `35`
 - *Array* `browser.clients` - array of clients matching this browser, objects in this array are similar to `client:change` event's data
 
-## `job:update`
+## Job
+
+### `job:start`
+
+TODO
+
+### `job:remove`
+
+TODO
+
+### `job:change`
+
+TODO
+
+### `job:update`
 
 Triggers when a job's changes, i.e. a test from this job finishes.
 
 **Params:**
 - *String* `id` - ID of a job
+
+### `job:complete`
+
+TODO

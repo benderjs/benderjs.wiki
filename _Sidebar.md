@@ -18,6 +18,7 @@
 - [Reporters](https://github.com/benderjs/benderjs/wiki/Reporters)
 - [Test builders](https://github.com/benderjs/benderjs/wiki/Test-builders)
 - [Page builders](https://github.com/benderjs/benderjs/wiki/Page-builders)
+- [Preprocessors](https://github.com/benderjs/benderjs/wiki/Preprocessors)
 - [Events](https://github.com/benderjs/benderjs/wiki/Events)
 - Server modules
 - [Requests](https://github.com/benderjs/benderjs/wiki/Requests)

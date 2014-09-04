@@ -266,12 +266,12 @@ Each test group has multiple configuration options:
         SampleGroup: {
             applications: ['foo'],
             basePath: 'tests/',
-            paths: ['/']
+            paths: ['**']
         }
     }
     
     /*
-    when a test from the SampleGroup is executed, application's files will be included in the test page
+    when a test from the SampleGroup is executed, 'foo' application's files will be included in the test page
     */
     ```
     
@@ -288,13 +288,14 @@ Each test group has multiple configuration options:
             applications: ['foo'],
             framework: 'qunit', // this will override the default framework
             basePath: 'tests/',
-            paths: ['/']
+            paths: ['**']
         }
     }
     ```
     
 - `basePath` - base path to tests directory. *(Required)* 
-- `paths` - a list of paths used to build the tests list visible on the [Dashboard](https://github.com/benderjs/benderjs/wiki/Dashboard). Paths are relative to the `basePath` of the group. *(Required)*
+- `paths` - a list of paths (patterns) used to build the tests list visible on the [Dashboard](https://github.com/benderjs/benderjs/wiki/Dashboard). Paths are relative to the `basePath` of the group. Paths support globstar matching so patterns like `foo/**/*.js` are supported.
+*(Required)*
 
     Example:
     ```javascript
@@ -303,7 +304,10 @@ Each test group has multiple configuration options:
     tests: {
         SampleGroup: {
             basePath: 'tests/',
-            paths: ['one/', 'two/']
+            paths: [
+                'one/**',
+                'two/**'
+            ]
         }
     }
     
@@ -312,19 +316,23 @@ Each test group has multiple configuration options:
     */
     ```
     
-  You can exclude some paths, i.e. containing test assets. To do this add `!` at the beginning of the path.
+  You can exclude some paths, i.e. containing test assets, by adding `!` at the beginning of the path.
   
     Example:
     ```javascript
     tests: {
         SampleGroup: {
             basePath: 'tests/',
-            paths: ['one/', 'two/', '!_assets/']
+            paths: [
+                'one/**',
+                'two/**',
+                '!one/_assets/**'
+            ]
         }
     }
     
     /*
-    such configuration means that all _assets/ directories found in tests/one/ and tests/two/ will be omitted
+    such configuration means that 'one/_assets/' directory will be omitted
     */
     ```
     
@@ -341,7 +349,7 @@ Each test group has multiple configuration options:
     tests: {
         SampleGroup: {
             basePath: 'tests/',
-            paths: ['one/', 'two/', '!_assets/'],
+            paths: ['one/**'],
             regressions: {
                 'one/foo#test of a feature': 'navigator.userAgent.toLowerCase().indexOf( "trident" ) > -1'
             }

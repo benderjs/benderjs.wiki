@@ -137,15 +137,32 @@ Triggers when the list of browsers changes i.e. when a client connects to/discon
 
 ### `job:start`
 
-TODO
+Triggers when a job is created.
+
+**Params:**
+- *Object* `job` - job object
+- *Array* `job.browsers` - array of job's browsers
+- *Boolean* `job.coverage` - flag telling if the code coverage report is available for this job
+- *Number* `job.created` - job creation timestamp
+- *String* `job.description` - job description
+- *Array* `job.filter` - list of filters used to create this job
+- *Boolean* `job.snapshot` - flag telling if a code snapshot was taken for this job
+- *Boolean* `job.done` - flag telling if a job is done
+- *String* `job._id` - ID of a job
 
 ### `job:remove`
 
-TODO
+Triggers when a job is deleted.
+
+**Params:**
+- *String* `jobId` - deleted job ID
 
 ### `job:change`
 
-TODO
+Triggers when a job is edited.
+
+**Params:**
+- *Object* `job` - job object, same as in `job:start` event
 
 ### `job:update`
 
@@ -156,4 +173,8 @@ Triggers when a job's changes, i.e. a test from this job finishes.
 
 ### `job:complete`
 
-TODO
+Triggers when all the tasks for this job are completed.
+
+**Params:**
+- *Object* `job` - job object, same as in `job:start` event
+- *Number* `status` - job status, on of the statuses defined in `bender.jobs.STATUS` enum

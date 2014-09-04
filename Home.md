@@ -32,3 +32,4 @@ It's easy to customize, highly configurable and extensible thanks to [plugins](h
 - [benderjs-amd](https://github.com/benderjs/benderjs-amd) - basic AMD support
 - [benderjs-ckeditor](https://github.com/benderjs/benderjs-ckeditor) - CKEditor plugin, used for [CKEditor](http://ckeditor.com) tests
 - [benderjs-jquery](https://github.com/benderjs/benderjs-jquery) - creates multiple tests for specified jQuery versions
+- [benderjs-coverage](https://github.com/benderjs/benderjs-coverage) - code coverage support using Istanbul

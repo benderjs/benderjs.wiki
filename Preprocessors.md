@@ -28,6 +28,7 @@ The `process` function should return a received file object or a promise for thi
 
 The promise should be compatible with [Promises/A+ specification](http://promisesaplus.com/).
 
+In case you're looking for a good example of a pre-processor plugin, please check [benderjs-coverage](https://github.com/benderjs/benderjs-coverage) plugin.
 ## File object
 
 A `file` object is passed to the `process` function.

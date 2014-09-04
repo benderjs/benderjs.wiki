@@ -28,15 +28,34 @@ Triggers when a client(browser) connects to Bender server.
 
 ### `client:afterRegister`
 
-TODO
+Triggers after registering a client on the server.
+
+**Params:**
+- *Object* `client` - client details
+- *String* `client.id` - ID of the client e.g. `82b3810b-d80e-49bb-834e-354aab53b33a`
+- *String* `client.ua` - client's User Agent e.g. `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/35.0.1916.153 Safari/537.36`
+- *String* `client.browser` - name of client browser, e.g. `chrome`
+- *Number* `client.version` - client browser version, e.g. `37`
+- *String* `client.addr` - client's address e.g. `192.168.1.5:1030`
+- *Boolean* `client.ready` - client's readiness, if `true` it means the client is currently performing some tests
 
 ### `client:run`
 
-TODO
+Triggers when a task for a client is available.
+
+**Params:**
+- *String* `clientId` - ID of a client
+- *Object* `task` - task object
+- *String* `task.id` - ID of a task
+- *String* `task.jobId` - ID of a task's job
+- *String* `task.btId` - ID of a browser task
 
 ### `client:getTask`
 
-TODO
+Triggers when a task for a client is needed - e.g. after a client registers, completes a task, a job is created or changed.
+
+**Params:**
+- *Object* `client` - client object, the same as in `client:afterRegister` event
 
 ### `client:change`
 
@@ -72,8 +91,8 @@ Triggers when a client completes a whole test file.
 **Params:**
 - *Object* `result` - test result object
 - *Object* `result.client` - client object, same as in the `client:change` event
-- *String* `result.tbId - ID of a browser's task, used by the database e.g. `Z3kaJUnrLT3RAcvP`
-- *String* `result.jobId - ID of a job, used by the database e.g. `9wEVoMWRKAXwJe9C`
+- *String* `result.btId` - ID of a browser's task, used by the database e.g. `Z3kaJUnrLT3RAcvP`
+- *String* `result.jobId` - ID of a job, used by the database e.g. `9wEVoMWRKAXwJe9C`
 - *Boolean* `result.success` - test success flag
 - *Number* `result.duration` - test duration, in milliseconds
 - *Boolean* `result.ignored` - ignored test flag

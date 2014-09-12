@@ -1,12 +1,14 @@
 Bender.js exposes a command-line interface. At the moment you can use following commands:
 
 - [init](https://github.com/benderjs/benderjs/wiki/Command-line#init)
-- [clean](https://github.com/benderjs/benderjs/wiki/Command-line#clean)
+- [run](https://github.com/benderjs/benderjs/wiki/Command-line#run)
 - [server run](https://github.com/benderjs/benderjs/wiki/Command-line#server-run)
 - [server start](https://github.com/benderjs/benderjs/wiki/Command-line#server-start)
 - [server stop](https://github.com/benderjs/benderjs/wiki/Command-line#server-stop)
 - [server status](https://github.com/benderjs/benderjs/wiki/Command-line#server-status)
+- [server list](https://github.com/benderjs/benderjs/wiki/Command-line#server-list)
 - [version](https://github.com/benderjs/benderjs/wiki/Command-line#version)
+- [clean](https://github.com/benderjs/benderjs/wiki/Command-line#clean)
 
 If you want to see more details for any of below commands, execute it with `-h` or `--help` flag.
 
@@ -19,13 +21,16 @@ Initializes Bender in current working directory. It means that the basic file st
 
 If any of the above files already exists, it's not being overridden.
 
-## clean
+## run
 
-**Dangerous!**
+Runs the tests in a browser and output the results to the console.
 
-Clears Bender's cache and wipes the databases. Meaning it will remove all the jobs and all of its tests.
-
-It does not affect Bender's local and project configurations.
+This command accepts following options:
+- `-b` or `--browser` - name of the browser to start, default: `phantomjs`
+- `-l` or `--list` - optional flag telling Bender to list all available browsers
+- `-p` or `--port` - port on which Bender will listen, default: `1030`
+- `-H` or `--host` - host name used to run Bender, default: `0.0.0.0`
+- `-c` or `--config` - path to alternative project's configuration file, default: `bender.js`
 
 ## server run
 
@@ -57,6 +62,18 @@ Stops Bender server running in the background.
 
 Shows the status of Bender server running in the background.
 
+## server list
+
+Lists all Bender server daemons running in the background.
+
 ## version
 
 Displays current Bender version.
+
+## clean
+
+**Dangerous!**
+
+Clears Bender's cache and wipes the databases. Meaning it will remove all the jobs and all of its tests.
+
+It does not affect Bender's local and project configurations.

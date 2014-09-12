@@ -25,6 +25,8 @@ If any of the above files already exists, it's not being overridden.
 
 Runs the tests in a browser and output the results to the console.
 
+You can optionally specify an ID of a test you wish to run in a browser.
+
 This command accepts following options:
 - `-b` or `--browser` - name of the browser to start, default: `phantomjs`
 - `-l` or `--list` - optional flag telling Bender to list all available browsers
@@ -57,6 +59,10 @@ You can check the status of the server using `bender server status` commend desc
 ## server stop
 
 Stops Bender server running in the background.
+
+You can optionally specify a UID of a server you wish to stop, otherwise it will try to stop a Bender server daemon running in the current directory.
+
+A server's UID can be obtained with `bender server list` command.
 
 ## server status
 

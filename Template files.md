@@ -1,5 +1,3 @@
-## Overview
-
 Bender allows using template files in your tests. You can use them to provide some common scripts or HTML for tests.
 
 ## Usage

@@ -9,6 +9,7 @@
 - [Command line](https://github.com/benderjs/benderjs/wiki/Command-line)
 - Manual tests
 - [Test directives](https://github.com/benderjs/benderjs/wiki/Test-directives)
+- [Template files](https://github.com/benderjs/benderjs/wiki/Template-files)
 - [Using Bender with Travis](https://github.com/benderjs/benderjs/wiki/Using-Bender-with-Travis)
 - [Using Bender with Jenkins](https://github.com/benderjs/benderjs/wiki/Using-Bender-with-Jenkins)
 

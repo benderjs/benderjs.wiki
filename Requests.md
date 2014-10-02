@@ -10,7 +10,7 @@
 - [`/jobs/<jobID>/restart`](https://github.com/benderjs/benderjs/wiki/Requests#jobsjobidrestart)
 - [`/jobs/<jobID>/tests/<testID/testFile>`](https://github.com/benderjs/benderjs/wiki/Requests#jobsjobidteststestidtestfile)
 - [`/jobs/<jobID>/apps/<filePath>`](https://github.com/benderjs/benderjs/wiki/Requests#jobsjobidappsfilepath)
-- [`/capture`](https://github.com/benderjs/benderjs/wiki/Requests#capture)
+- [`/capture/<mode>`](https://github.com/benderjs/benderjs/wiki/Requests#capturemode)
 - [`/clients/<UUID>`](https://github.com/benderjs/benderjs/wiki/Requests#clientsuuid)
 - [`/apps/<appID>/<filePath>`](https://github.com/benderjs/benderjs/wiki/Requests#appsappidfilepath)
 - [`/plugins/<filePath>`](https://github.com/benderjs/benderjs/wiki/Requests#pluginsfilepath)
@@ -219,9 +219,16 @@ Get a test page or a test's file from the snapshot stored in a job with given `j
 
 Get an applications' file from the shapshot stored in a job with given `jobID`. This works only for applications stored locally - proxied application won't be stored in a snapshot.
 
-### `/capture`
+### `/capture/<mode>`
 
-Redirects to a client's capture page. See below.
+Redirects to a client's capture page (see below).
+
+Available modes:
+- **manual** - client will accept manual tests only
+- **unit** - client will accept unit (automatic) tests only
+- **all** - client will accept all kinds of tests
+
+The **unit** mode will be used if none was provided.
 
 ### `/clients/<UUID>`
 

@@ -56,10 +56,17 @@ Below is the list of default Bender configuration options:
 
 - [applications](https://github.com/benderjs/benderjs/wiki/Configuration#applications)
 - [browsers](https://github.com/benderjs/benderjs/wiki/Configuration#browsers)
+- [captureTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#capturetimeout)
+- [debug](https://github.com/benderjs/benderjs/wiki/Configuration#debug)
 - [framework](https://github.com/benderjs/benderjs/wiki/Configuration#framework)
+- [hostname](https://github.com/benderjs/benderjs/wiki/Configuration#hostname)
+- [manualBrowsers](https://github.com/benderjs/benderjs/wiki/Configuration#manualbrowsers)
+- [manualTestTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#manualtesttimeout)
 - [plugins](https://github.com/benderjs/benderjs/wiki/Configuration#plugins)
+- [port](https://github.com/benderjs/benderjs/wiki/Configuration#port)
 - [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowavgthreshold)
 - [slowThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowthreshold)
+- [startBrowser](https://github.com/benderjs/benderjs/wiki/Configuration#startBrowser)
 - [testRetries](https://github.com/benderjs/benderjs/wiki/Configuration#testretries)
 - [tests](https://github.com/benderjs/benderjs/wiki/Configuration#tests)
 - [testTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#testtimeout)
@@ -192,6 +199,20 @@ This means if you create a job for all of these browsers, any version of Chrome 
 */
 ```
 
+#### captureTimeout
+
+*(Optional)*
+
+**Default:** 10s
+
+A timeout before which a launched browser should connect to the server.
+
+#### debug
+
+*(Optional)*
+
+Enable debug logs and expanded stack traces.
+
 #### framework
 
 *(Optional)*
@@ -203,6 +224,28 @@ Example:
 framework: 'yui'
 ```
 
+#### hostname
+
+*(Optional)*
+
+A host on which the HTTP and WebSockets servers will listen.
+
+#### manualBrowsers
+
+*(Optional)*
+
+**Default:** `['IE8', 'IE9', 'IE10', 'IE11', 'Firefox', 'Safari', 'Chrome', 'Opera']`
+
+A list of browsers accepting manual tests.
+
+#### manualTestTimeout
+
+*(Optional)*
+
+**Default:** 60s
+
+A timeout after which a manual test is marked as failed while executed from a job.
+
 #### plugins
 
 *(Required)*
@@ -213,6 +256,12 @@ Example:
 ```javascript
 plugins: ['benderjs-jasmine', 'benderjs-jquery']
 ```
+
+#### port
+
+*(Optional)*
+
+A port on which the HTTP and WebSockets servers will listen.
 
 #### slowAvgThreshold
 
@@ -229,6 +278,14 @@ Average test duration threshold above which a test is marked as slow.
 **Default:** 30s
 
 Test duration threshold above which a test is marked as slow.
+
+#### startBrowser
+
+*(Optional)*
+
+**Default:** phantomjs
+
+Name of a browser to start when executing bender run command.
 
 #### testRetries
 

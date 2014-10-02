@@ -66,7 +66,7 @@ Below is the list of default Bender configuration options:
 - [port](https://github.com/benderjs/benderjs/wiki/Configuration#port)
 - [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowavgthreshold)
 - [slowThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowthreshold)
-- [startBrowser](https://github.com/benderjs/benderjs/wiki/Configuration#startBrowser)
+- [startBrowser](https://github.com/benderjs/benderjs/wiki/Configuration#startbrowser)
 - [testRetries](https://github.com/benderjs/benderjs/wiki/Configuration#testretries)
 - [tests](https://github.com/benderjs/benderjs/wiki/Configuration#tests)
 - [testTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#testtimeout)

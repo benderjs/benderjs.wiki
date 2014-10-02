@@ -25,11 +25,13 @@ It's easy to customize, highly configurable and extensible thanks to [plugins](h
 
 - [benderjs-jasmine](https://github.com/benderjs/benderjs-jasmine) - adapter for [Jasmine](http://jasmine.github.io)
 - [benderjs-qunit](https://github.com/benderjs/benderjs-qunit) - adapter for [QUnit](http://qunitjs.com)
+- [benderjs-mocha](https://github.com/benderjs/benderjs-mocha) - adapter for [Mocha](http://visionmedia.github.io/mocha/)
 - [benderjs-yui](https://github.com/benderjs/benderjs-yui) - adapter for [YUI3](http://yuilibrary.com/yui/docs/test/)
 
 ## Available plugins
 
-- [benderjs-amd](https://github.com/benderjs/benderjs-amd) - basic AMD support
-- [benderjs-ckeditor](https://github.com/benderjs/benderjs-ckeditor) - CKEditor plugin, used for [CKEditor](http://ckeditor.com) tests
+- [benderjs-chai](https://github.com/benderjs/benderjs-chai) - adapter for [Chai](http://chaijs.com) assertions
+- [benderjs-sinon](https://github.com/benderjs/benderjs-sinon) - adapter for [Sinon.js](http://sinonjs.org)
+- [benderjs-amd](https://github.com/benderjs/benderjs-amd) - basic AMD support using [Require.js](http://requirejs.org/)
 - [benderjs-jquery](https://github.com/benderjs/benderjs-jquery) - creates multiple tests for specified jQuery versions
 - [benderjs-coverage](https://github.com/benderjs/benderjs-coverage) - code coverage support using Istanbul

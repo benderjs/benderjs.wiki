@@ -1,15 +1,17 @@
-- [Manual test structure]()
-- [Manual test execution]()
-- [Manual test configuration]()
+- [Overview](https://github.com/benderjs/benderjs/wiki/Manual-tests#overview)
+- [Structure](https://github.com/benderjs/benderjs/wiki/Manual-tests#structure)
+- [Testing](https://github.com/benderjs/benderjs/wiki/Manual-tests#testing)
+- [Configuration](https://github.com/benderjs/benderjs/wiki/Manual-tests#configuration)
+- [Test directives](https://github.com/benderjs/benderjs/wiki/Manual-tests#test-directives)
 
-## Manual test structure
-
-TODO
-
-## Manual test execution
+## Structure
 
 TODO
 
-## Manual test configuration
+## Testing
+
+TODO
+
+## Configuration
 
 TODO

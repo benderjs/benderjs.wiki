@@ -1,0 +1,1 @@
+Bender allows to use some template files in your tests. You can use them to provide some common scripts or HTML for tests.

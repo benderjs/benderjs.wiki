@@ -33,5 +33,6 @@ It's easy to customize, highly configurable and extensible thanks to [plugins](h
 - [benderjs-chai](https://github.com/benderjs/benderjs-chai) - adapter for [Chai](http://chaijs.com) assertions
 - [benderjs-sinon](https://github.com/benderjs/benderjs-sinon) - adapter for [Sinon.js](http://sinonjs.org)
 - [benderjs-amd](https://github.com/benderjs/benderjs-amd) - basic AMD support using [Require.js](http://requirejs.org/)
+- [benderjs-coverage](https://github.com/benderjs/benderjs-coverage) - code coverage support using [Istanbul](http://gotwarlost.github.io/istanbul/)
 - [benderjs-jquery](https://github.com/benderjs/benderjs-jquery) - creates multiple tests for specified jQuery versions
-- [benderjs-coverage](https://github.com/benderjs/benderjs-coverage) - code coverage support using Istanbul
+- [benderjs-reporter-junit](https://github.com/benderjs/benderjs-reporter-junit) - JUnit XML compatible reporter

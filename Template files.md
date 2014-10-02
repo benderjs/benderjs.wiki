@@ -1,3 +1,9 @@
+- [Overview](https://github.com/benderjs/benderjs/wiki/Template-files#overview)
+- [Usage](https://github.com/benderjs/benderjs/wiki/Template-files#usage)
+- [How it works](https://github.com/benderjs/benderjs/wiki/Template-files#how-it-works)
+
+## Overview
+
 Bender allows using template files in your tests. You can use them to provide some common scripts or HTML for tests.
 
 ## Usage

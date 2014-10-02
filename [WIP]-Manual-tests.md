@@ -4,6 +4,10 @@
 - [Configuration](https://github.com/benderjs/benderjs/wiki/Manual-tests#configuration)
 - [Test directives](https://github.com/benderjs/benderjs/wiki/Manual-tests#test-directives)
 
+## Overview
+
+TODO
+
 ## Structure
 
 TODO
@@ -13,5 +17,9 @@ TODO
 TODO
 
 ## Configuration
+
+TODO
+
+## Test directives
 
 TODO

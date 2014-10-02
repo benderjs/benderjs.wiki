@@ -180,13 +180,13 @@ tests: {
         applications: [ 'ago' ],
         basePath: 'tests/',
         paths: [
-            '/',
-            '!assets/'
+            '**',
+            '!assets/**'
         ]
     }
 }
 ```
-Here we add `ago` to the applications list, set the `basePath` to `tests/` directory and and use `/` path as the directory containing our tests. Finally, we mark `assets/` directory to be excluded using `!` at the beginning of its path.
+Here we add `ago` to the applications list, set the `basePath` to `tests/` directory and and use `**` pattern to find test files in that directory. Finally, we exclude `assets` directory using `!` at the beginning of the pattern - `!assets/**`.
 
 Complete configuration file should look as follows:
 ```javascript
@@ -209,8 +209,8 @@ var config = {
 			applications: [ 'ago' ],
 			basePath: 'tests/',
 			paths: [
-				'/',
-				'!assets/'
+				'**',
+				'!assets/**'
 			]
 		}
 	}

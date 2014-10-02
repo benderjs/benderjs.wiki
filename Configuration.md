@@ -153,6 +153,7 @@ Each application has multiple properties that can be defined:
     http://localhost:1030/apps/custom-url/core.js
     http://localhost:1030/apps/custom-url/lib/bar.js
     */
+    ```
 
 - `files` - an array of files that should be included in the test context. *(Required)*
 

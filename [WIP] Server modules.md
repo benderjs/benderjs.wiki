@@ -1,20 +1,5 @@
-- [Overview]()
-- [Modules]()
-  - [applications]() - manages applications' resources required by tests
-  - [browsers]() - manages clients connected to the server
-  - [cli]() - contains handlers for the command line interface
-  - [config]() - manages the server's configuration
-  - [database]() - manages databases used by the server
-  - [files]() - manages files
-  - [jobs]() - manages jobs
-  - [launcher]() - lists and launches web browsers
-  - [logger]() - manages loggers
-  - [plugins]() - manages plugins' resources
-  - [server]() - handles HTTP server
-  - [sockets]() - handles WebSockets
-  - [template]() - handles test page building process
-  - [tests]() - manages tests
-  - [utils]() - contains reusable utilities
+- [Overview](https://github.com/benderjs/benderjs/wiki/Server-modules#overview)
+- [Modules](https://github.com/benderjs/benderjs/wiki/Server-modules#modules)
 
 ## Overview
 
@@ -26,60 +11,76 @@ TODO
 
 ### applications
 
-TODO
+Manages applications' resources required by tests.
 
 ### browsers
 
-TODO
-
-### config
-
-TODO
+Manages clients connected to the server.
 
 ### cli
 
-TODO
+contains handlers for the command line interface
+
+### config
+
+manages the server's configuration
 
 ### database
 
-TODO
+manages databases used by the server
 
 ### files
 
-TODO
+manages files
 
 ### jobs
 
-TODO
+manages jobs
 
 ### launcher
 
-TODO
+lists and launches web browsers
 
 ### logger
+
+manages loggers
+
+### middlewares
+
+TODO
+
+### pagebuilders
 
 TODO
 
 ### plugins
 
+manages plugins
+
+### reporters
+
 TODO
 
 ### server
 
-TODO
+handles HTTP server
 
 ### sockets
 
-TODO
+handles WebSockets
 
 ### template
+
+handles test page building process
+
+### testbuilders
 
 TODO
 
 ### tests
 
-TODO
+manages tests
 
 ### utils
 
-TODO
+contains reusable utilities

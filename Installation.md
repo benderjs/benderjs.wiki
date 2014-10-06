@@ -23,15 +23,24 @@ In case of local installation, to run Bender type:
 You should see following message:
 
 ```
-command argument is required
+Error: Missing command for "bender".
 
-Usage: bender <command>
+Usage: bender <command> [options]
 
-command     
-  init        Initialize Bender.js for this directory
-  clean       Clean all Bender.js local files except the configuration
-  server      Start Bender.js server
-  version     Print Bender.js version
+Commands:
+
+  clean    Clean all Bender.js local files except the configuration
+  init     Initialize Bender.js for this directory
+  run      Run the tests in a browser and output the results to the console
+  server   Handle Bender.js server
+  version  Print Bender.js version
+
+Options:
+
+  -c, --config    Alternative path to Bender.js configuration file [bender.js]
+  -d, --debug     Enable debug logs
+  -H, --hostname  Hostname used to run the server
+  -p, --port      Port on which the server will listen
 ```
 
 To test your project you will need at least one test framework adapter installed:

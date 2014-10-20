@@ -65,7 +65,7 @@ Test framework adapter should add two function to `bender` namespace: `start` an
 
 Function should be executed to notify Bender that a single test is complete.
 
-### `bedner.next(result)`
+### `bender.next(result)`
 
 **Params**:
 - *Object* `result` - result object

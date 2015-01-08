@@ -14,7 +14,7 @@ Example:
 
 ```js
 module.exports = {
-    name: 'bener-preporcessor-example',
+    name: 'bender-preporcessor-example',
 
     process: function (file) {
 

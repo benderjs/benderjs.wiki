@@ -58,6 +58,7 @@ Below is the list of default Bender configuration options:
 - [browsers](https://github.com/benderjs/benderjs/wiki/Configuration#browsers)
 - [captureTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#capturetimeout)
 - [debug](https://github.com/benderjs/benderjs/wiki/Configuration#debug)
+- [defermentTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#defermenttimeout)
 - [framework](https://github.com/benderjs/benderjs/wiki/Configuration#framework)
 - [hostname](https://github.com/benderjs/benderjs/wiki/Configuration#hostname)
 - [manualBrowsers](https://github.com/benderjs/benderjs/wiki/Configuration#manualbrowsers)
@@ -213,6 +214,14 @@ A timeout before which a launched browser should connect to the server.
 *(Optional)*
 
 Enable debug logs and expanded stack traces.
+
+#### defermentTimeout
+
+*(Optional)*
+
+**Default:** 5s
+
+A timeout before which a plugin should finish initializing on a test page. Bender exposes `bender.defer()` method that allows to defer the test execution and returns an `unlock` function. The `unlock` function should be called before this timeout expires.
 
 #### framework
 

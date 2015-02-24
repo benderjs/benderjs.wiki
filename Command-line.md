@@ -76,6 +76,8 @@ Lists all Bender server daemons running in the background.
 
 Displays current Bender version.
 
+**Note:** Deprecated since 0.2.2, please use `-v/--version` flag instead.
+
 ## clean
 
 **Dangerous!**

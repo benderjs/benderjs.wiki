@@ -156,7 +156,7 @@ Each application has multiple properties that can be defined:
     */
     ```
 
-- `files` - an array of files that should be included in the test context. *(Required)*
+- `files` - an array of files that should be included in the test context. *(Optional)*
 
     Example:
     ```javascript

@@ -59,14 +59,16 @@ bender-<pluginName>-<propertyName>
 Example:
 ```javascript
 /* bender-custom-foo: bar */
-/* bender-custom-bar: baz */
+/* bender-custom-bar-baz: qux */
 ```
 
 During the test building process, the above directives will be translated to `custom` object:
 ```javascript
 custom: {
-   foo: 'bar',
-   bar: 'baz'
+    foo: 'bar',
+    bar: {
+        baz: 'qux'
+    }
 }
 ```
 

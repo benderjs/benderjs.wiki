@@ -51,7 +51,7 @@ Three modes are available:
 
 It's possible to add custom directives and use them within a plugin or a test page. A good practice is to namespace custom directives (e.g. in case there are several of them used in a single plugin).
 
-Directive name should follow below naming convention:
+Directive names should follow below naming convention:
 ```
 bender-<pluginName>-<propertyName>
 ```

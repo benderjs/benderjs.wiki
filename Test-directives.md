@@ -73,5 +73,3 @@ custom: {
 ```
 
 and added to test's data object. This means, it can be accessed from a test builder, page builder or even a test context using `bender.testData` object.
-
-For a better example on how to use custom directives, check the source code of [benderjs-ckeditor](https://github.com/benderjs/benderjs-ckeditor) plugin.

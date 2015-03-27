@@ -42,7 +42,7 @@ Now let's write some tests.
 
 First, we'll test basic API of our library.
 
-### `script.js`:
+### script.js:
 ```javascript
 
 /* bender-tags: script */
@@ -82,7 +82,7 @@ Then, we add some helper functions stored in `tests/assets/helpers.js` file usin
 
 Finally, we write some tests using Jasmine's API.
 
-### `html.js`:
+### html.js:
 ```javascript
 /* bender-tags: html */
 /* bender-include: %BASE_PATH%assets/helpers.js, %BASE_PATH%assets/results.js */
@@ -127,7 +127,7 @@ describe( 'Ago', function() {
 
 This test looks pretty similar to the previous one. The only addition is `assets/results.js` file included.
 
-### `html.html`:
+### html.html:
 ```html
 <ul class="dates">
 	<li>Wed, 09 Aug 1995 00:00:00 GMT</li>

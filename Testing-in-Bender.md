@@ -181,7 +181,7 @@ tests: {
         basePath: 'tests/',
         paths: [
             '**',
-            '!assets/**'
+            '!**/assets/**'
         ]
     }
 }

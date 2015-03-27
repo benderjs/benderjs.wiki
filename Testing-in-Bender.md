@@ -225,12 +225,13 @@ Having the tests and Bender configuration ready, it's time to launch some tests.
 
 First, start Bender server with command:
 ```
-bender server start
+bender server run
 ```
 or
 ```
-bender server run
+bender server start
 ```
+Please be warned that at the moment, starting a daemon is supported **on Unix systems only**.
 
 Now open `http://localhost:1030` URL in your browsers. You should see Bender Dashboard with the tests on the list. To run them, press `Start tests` button or press one of the IDs to launch a test separately.
 

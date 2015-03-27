@@ -232,7 +232,7 @@ or
 bender server run
 ```
 
-Now open `http://localhost:1030` URL in your browsers. You should see Bender Dashboard with our tests on the list. To run them, press `Start tests` button or press one of the IDs to lauch a test separately.
+Now open `http://localhost:1030` URL in your browsers. You should see Bender Dashboard with the tests on the list. To run them, press `Start tests` button or press one of the IDs to launch a test separately.
 
 ---
 

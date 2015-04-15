@@ -37,3 +37,4 @@ It's easy to customize, highly configurable and extensible thanks to [plugins](h
 - [benderjs-jquery](https://github.com/benderjs/benderjs-jquery) - creates multiple tests for specified jQuery versions
 - [benderjs-reporter-junit](https://github.com/benderjs/benderjs-reporter-junit) - JUnit XML compatible reporter
 - [benderjs-proxy](https://github.com/benderjs/benderjs-proxy) - HTTP proxy for Bender.js using [node-http-proxy](https://github.com/nodejitsu/node-http-proxy)
+- [benderjs-promise](https://github.com/benderjs/benderjs-promise) - ES6-style Promises for Bender.js

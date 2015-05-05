@@ -1,1 +1,1 @@
-Copyright (c) 2014, CKSource - Frederico Knabben
+Copyright (c) 2014-2015, CKSource - Frederico Knabben

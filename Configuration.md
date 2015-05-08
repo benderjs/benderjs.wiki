@@ -216,7 +216,7 @@ A timeout before which a launched browser should connect to the server.
 
 *(Optional)*
 
-Location of the certificate file. Related to [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privateKey) and [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure).
+Location of the certificate file. Related to [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privatekey) and [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure).
 
 #### debug
 
@@ -294,7 +294,7 @@ Location of the private key file. Related to [certificate](https://github.com/be
 
 **Default:** false
 
-Flag telling whether to serve contents over HTTPS and WSS. To make it work properly you have to also define path to [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privateKey) and [certificate](https://github.com/benderjs/benderjs/wiki/Configuration#certificate).
+Flag telling whether to serve contents over HTTPS and WSS. To make it work properly you have to also define path to [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privatekey) and [certificate](https://github.com/benderjs/benderjs/wiki/Configuration#certificate).
 
 #### slowAvgThreshold
 

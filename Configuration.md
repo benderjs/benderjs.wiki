@@ -282,6 +282,12 @@ plugins: ['benderjs-jasmine', 'benderjs-jquery']
 
 A port on which the HTTP and WebSockets servers will listen.
 
+#### privateKey
+
+*(Optional)*
+
+Location of the private key file. Related to [certificate](https://github.com/benderjs/benderjs/wiki/Configuration#certificate) and [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure).
+
 #### secure
 
 *(Optional)*

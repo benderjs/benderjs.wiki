@@ -57,6 +57,7 @@ Below is the list of default Bender configuration options:
 - [applications](https://github.com/benderjs/benderjs/wiki/Configuration#applications)
 - [browsers](https://github.com/benderjs/benderjs/wiki/Configuration#browsers)
 - [captureTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#capturetimeout)
+- [certificate](https://github.com/benderjs/benderjs/wiki/Configuration#certificate)
 - [debug](https://github.com/benderjs/benderjs/wiki/Configuration#debug)
 - [defermentTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#defermenttimeout)
 - [framework](https://github.com/benderjs/benderjs/wiki/Configuration#framework)
@@ -65,6 +66,7 @@ Below is the list of default Bender configuration options:
 - [manualTestTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#manualtesttimeout)
 - [plugins](https://github.com/benderjs/benderjs/wiki/Configuration#plugins)
 - [port](https://github.com/benderjs/benderjs/wiki/Configuration#port)
+- [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privateKey)
 - [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure)
 - [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowavgthreshold)
 - [slowThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowthreshold)
@@ -210,6 +212,12 @@ This means if you create a job for all of these browsers, any version of Chrome 
 
 A timeout before which a launched browser should connect to the server.
 
+#### certificate
+
+*(Optional)*
+
+Location of the certificate file. Related to [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privateKey) and [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure).
+
 #### debug
 
 *(Optional)*
@@ -280,7 +288,7 @@ A port on which the HTTP and WebSockets servers will listen.
 
 **Default:** false
 
-Flag telling whether to serve contents over HTTPS and WSS.
+Flag telling whether to serve contents over HTTPS and WSS. To make it work properly you have to also define path to [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privateKey) and [certificate](https://github.com/benderjs/benderjs/wiki/Configuration#certificate).
 
 #### slowAvgThreshold
 

@@ -66,7 +66,7 @@ Below is the list of default Bender configuration options:
 - [manualTestTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#manualtesttimeout)
 - [plugins](https://github.com/benderjs/benderjs/wiki/Configuration#plugins)
 - [port](https://github.com/benderjs/benderjs/wiki/Configuration#port)
-- [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privateKey)
+- [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privatekey)
 - [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure)
 - [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowavgthreshold)
 - [slowThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowthreshold)

@@ -65,6 +65,7 @@ Below is the list of default Bender configuration options:
 - [manualTestTimeout](https://github.com/benderjs/benderjs/wiki/Configuration#manualtesttimeout)
 - [plugins](https://github.com/benderjs/benderjs/wiki/Configuration#plugins)
 - [port](https://github.com/benderjs/benderjs/wiki/Configuration#port)
+- [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure)
 - [slowAvgThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowavgthreshold)
 - [slowThreshold](https://github.com/benderjs/benderjs/wiki/Configuration#slowthreshold)
 - [startBrowser](https://github.com/benderjs/benderjs/wiki/Configuration#startbrowser)
@@ -272,6 +273,14 @@ plugins: ['benderjs-jasmine', 'benderjs-jquery']
 *(Optional)*
 
 A port on which the HTTP and WebSockets servers will listen.
+
+#### secure
+
+*(Optional)*
+
+**Default:** false
+
+Flag telling whether to serve contents over HTTPS and WSS.
 
 #### slowAvgThreshold
 

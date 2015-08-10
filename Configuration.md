@@ -218,6 +218,8 @@ A timeout before which a launched browser should connect to the server.
 
 Location of the certificate file. Related to [privateKey](https://github.com/benderjs/benderjs/wiki/Configuration#privatekey) and [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure).
 
+If you wish to use secure connection when testing your project and you do not have a certificate file you may use `server.crt` included in Bender.js main directory or you may [generate your own](http://www.akadia.com/services/ssh_test_certificate.html) (you may need [OpenSSL tool](https://code.google.com/p/openssl-for-windows/downloads/list) on Windows)
+
 #### debug
 
 *(Optional)*
@@ -287,6 +289,8 @@ A port on which the HTTP and WebSockets servers will listen.
 *(Optional)*
 
 Location of the private key file. Related to [certificate](https://github.com/benderjs/benderjs/wiki/Configuration#certificate) and [secure](https://github.com/benderjs/benderjs/wiki/Configuration#secure).
+
+If you wish to use secure connection when testing your project and you do not have a private key file you may use `server.key` included in Bender.js main directory or you may [generate your own](http://www.akadia.com/services/ssh_test_certificate.html) (you may need [OpenSSL tool](https://code.google.com/p/openssl-for-windows/downloads/list) on Windows)
 
 #### secure
 
